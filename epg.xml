@@ -56,121 +56,9 @@
     <title lang="en">This is TNT Sports 5</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="virgin_uk.2265" start="20261206163000 +0100" stop="20261206223000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.419" start="20261206170000 +0100" stop="20261206203000 +0100">
-    <title lang="en">Live PL: Spurs v Arsenal</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f39e0568-2247-59a3-b503-283be844e0f5.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206170000 +0100" stop="20261206203000 +0100">
-    <title lang="en">Live PL: Spurs v Arsenal</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f39e0568-2247-59a3-b503-283be844e0f5.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261206170000 +0100" stop="20261206203000 +0100">
-    <title lang="en">Live: Premier League</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261206180000 +0100" stop="20261206210000 +0100">
-    <title lang="en">Live Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/d93b3c7f-86bf-5b78-a95a-45db5cdf38bb.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261206180000 +0100" stop="20261206210000 +0100">
-    <title lang="en">Live Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/d93b3c7f-86bf-5b78-a95a-45db5cdf38bb.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261206193000 +0100" stop="20261206200000 +0100">
-    <title lang="en">UEFA Extraordinary Stories</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/6c692d30-acaa-5951-87ec-8be6ad0a9624.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261206193000 +0100" stop="20261206194500 +0100">
-    <title lang="en">TNT Sports Cricket Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/c5605bd7-314f-5c95-9b0d-416093211dcd.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261206193000 +0100" stop="20261206194500 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/052ac3fb-bf5e-531a-a573-4a85a84a7169.jpg" />
-  </programme>
   <programme channel="ee_uk.452" start="20261206193000 +0100" stop="20261207060000 +0100">
     <title lang="en">This is TNT Sports 7</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.410" start="20261206194500 +0100" stop="20261206200000 +0100">
-    <title lang="en">TNT Sports Cricket Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/113018d1-880e-5b5d-a644-01407def57db.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261206194500 +0100" stop="20261206204500 +0100">
-    <title lang="en">Winter Olympic Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/d991c869-bf36-50f9-9b71-4f7d759e5a02.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261206200000 +0100" stop="20261206203000 +0100">
-    <title lang="en">Inside Serie A</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/cee608bd-26dd-56e0-b193-554c3ff24527.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261206200000 +0100" stop="20261206233000 +0100">
-    <title lang="en">Live: Snooker UK Championship</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/478db2d2-787d-58b9-8247-4204e7d44971.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261206203000 +0100" stop="20261206224500 +0100">
-    <title lang="en">Live: Serie A</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/9dbc83cd-5b86-5233-b049-c926705455b9.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261206203000 +0100" stop="20261206221500 +0100">
-    <title lang="en">Live NFL</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ccb08824-8f37-5ecf-9c62-6abe590d8446.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206203000 +0100" stop="20261206210000 +0100">
-    <title lang="en">Premier League 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/941c8e46-edd7-5155-9f29-312b26925b39.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261206203000 +0100" stop="20261206213000 +0100">
-    <title lang="en">New: PL 360: Rafael Benitez's Facts</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.411" start="20261206204500 +0100" stop="20261206220000 +0100">
-    <title lang="en">Live: Men's Alpine Skiing World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/6147ae7e-60c7-56b1-a825-13da5b99677e.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261206210000 +0100" stop="20261206233000 +0100">
-    <title lang="en">Live: Snooker UK Championship</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/478db2d2-787d-58b9-8247-4204e7d44971.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206210000 +0100" stop="20261206213000 +0100">
-    <title lang="en">Transfer 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/2e1f56ff-2378-5ea2-9254-78baccb43bfa.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261206210000 +0100" stop="20261206211500 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3c34d90f-bedb-5e2c-a42f-ebb8ab31802d.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261206211500 +0100" stop="20261206213000 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b14b3a39-65b6-5372-8ea1-91ead00e72c4.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206213000 +0100" stop="20261206220000 +0100">
-    <title lang="en">Transfer 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/08af16be-cfde-5b04-b255-e7ce4efc1ddb.jpg" />
   </programme>
   <programme channel="ee_uk.433" start="20261206213000 +0100" stop="20261207070000 +0100">
     <title lang="en">This Is TNT Sports Ultimate</title>
@@ -178,122 +66,22 @@
     <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261206213000 +0100" stop="20261207070000 +0100">
-    <title lang="en">Transfer 360: David Ginola</title>
+    <title lang="en">This is Ultra HD</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.411" start="20261206220000 +0100" stop="20261206230000 +0100">
-    <title lang="en">Jaecoo PWR</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/bc91f1f7-2e60-523f-8dca-69ab4e7eb57d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206220000 +0100" stop="20261206223000 +0100">
-    <title lang="en">Premier League 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/941c8e46-edd7-5155-9f29-312b26925b39.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261206221500 +0100" stop="20261207013000 +0100">
-    <title lang="en">Live NFL</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/354a267b-424a-5020-a6ed-1b888e917a7b.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206223000 +0100" stop="20261206230000 +0100">
-    <title lang="en">SNF</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/6da992d1-55c8-57b1-a0d7-878c17697821.jpg" />
   </programme>
   <programme channel="virgin_uk.2265" start="20261206223000 +0100" stop="20261207043000 +0100">
     <title lang="en">This is Ultra HD</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261206224500 +0100" stop="20261206230000 +0100">
-    <title lang="en">Groundbreaking</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e427f171-2d40-55a5-9d18-25654829f3fc.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261206230000 +0100" stop="20261206233000 +0100">
-    <title lang="en">Cyclocross</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a61cdec0-55c8-574d-a6ae-aa89aec59922.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261206230000 +0100" stop="20261207000000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/952d0a98-53bd-55db-86c0-9a0bf7f4a5bd.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206230000 +0100" stop="20261206233000 +0100">
-    <title lang="en">Premier League Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/093baadf-0ccf-54de-aabf-d3b2bdf2d726.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261206233000 +0100" stop="20261207000000 +0100">
-    <title lang="en">Training Day</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b541bded-e17d-50c3-a6cb-8fdb2a810931.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261206233000 +0100" stop="20261207000000 +0100">
-    <title lang="en">Cyclocross</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/32130281-ac6e-5d5b-8d94-7e2287b5aef0.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261206233000 +0100" stop="20261207010000 +0100">
-    <title lang="en">Ultimate Pool</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/1d71e7f8-6691-5854-b73a-558c1e8934cf.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261206233000 +0100" stop="20261207000000 +0100">
-    <title lang="en">Premier League Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8a160453-eb9a-5fc2-8143-911f8df7749f.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261207000000 +0100" stop="20261207010000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b3ba5062-1c9b-5ca7-bcb9-1cfca276a814.jpg" />
   </programme>
   <programme channel="ee_uk.409" start="20261207000000 +0100" stop="20261207030000 +0100">
     <title lang="en">UFC</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/314ef6a6-6a44-55c8-a17f-9f7750012d5d.jpg" />
   </programme>
-  <programme channel="ee_uk.411" start="20261207000000 +0100" stop="20261207003000 +0100">
-    <title lang="en">ILT20 Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e0cd0061-5546-509b-8b81-b6dcde7b2b4b.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261207000000 +0100" stop="20261207003000 +0100">
-    <title lang="en">Premier League Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/61aa1f15-9315-5783-a575-79c02cb9df8d.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261207003000 +0100" stop="20261207010000 +0100">
-    <title lang="en">ILT20 Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/31bdfdc5-1dce-5903-9811-1213a8fcedad.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261207003000 +0100" stop="20261207010000 +0100">
-    <title lang="en">Premier League Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/093baadf-0ccf-54de-aabf-d3b2bdf2d726.jpg" />
-  </programme>
   <programme channel="ee_uk.408" start="20261207010000 +0100" stop="20261207020000 +0100">
     <title lang="en">The Emirates FA Cup</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/45b76795-6589-5906-83de-033413fc6926.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261207010000 +0100" stop="20261207013000 +0100">
-    <title lang="en">Biathlon World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/d60d60ed-4733-5a94-89d5-fc0dced2569c.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261207010000 +0100" stop="20261207013000 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/052ac3fb-bf5e-531a-a573-4a85a84a7169.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261207010000 +0100" stop="20261207013000 +0100">
-    <title lang="en">Premier League Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8a160453-eb9a-5fc2-8143-911f8df7749f.jpg" />
   </programme>
   <programme channel="ee_uk.410" start="20261207013000 +0100" stop="20261207020000 +0100">
     <title lang="en">Biathlon World Cup</title>
