@@ -48,144 +48,19 @@
     <url>https://virgintvgo.virginmedia.com/en/epg/initial</url>
     <display-name>SKY ULTRA 2</display-name>
   </channel>
-  <programme channel="ee_uk.408" start="20261209031500 +0100" stop="20261209111500 +0100">
-    <title lang="en">Live Test Cricket</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/647e5fd9-aec0-5661-a7bb-188e20234443.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261209043000 +0100" stop="20261209103000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.450" start="20261209060000 +0100" stop="20261209110000 +0100">
-    <title lang="en">This is TNT Sports 5</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.451" start="20261209060000 +0100" stop="20261209110000 +0100">
-    <title lang="en">This is TNT Sports 6</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.452" start="20261209060000 +0100" stop="20261209110000 +0100">
-    <title lang="en">This is TNT Sports 7</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme channel="ee_uk.433" start="20261209070000 +0100" stop="20261209200000 +0100">
     <title lang="en">This Is TNT Sports Ultimate</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261209070000 +0100" stop="20261209123000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261209080000 +0100" stop="20261209090000 +0100">
-    <title lang="en">UEFA Europa League &amp; Conference League Magazine</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e82b3c9b-002b-56bc-9015-37c71f534be8.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209080000 +0100" stop="20261209090000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b3ba5062-1c9b-5ca7-bcb9-1cfca276a814.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209080000 +0100" stop="20261209090000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/69966816-bfd9-5b1d-9069-238b812c34b9.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261209080000 +0100" stop="20261209083000 +0100">
-    <title lang="en">Sky Sports Breakfast</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/19a5e2f0-045a-5764-91b7-2d32637c732b.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209080000 +0100" stop="20261209090000 +0100">
-    <title lang="en">Premier League Best Goals</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e2e85dca-eb2d-5e0b-8428-0cb7964521d6.jpg" />
   </programme>
   <programme channel="ee_uk.419" start="20261209083000 +0100" stop="20261209170000 +0100">
     <title lang="en">Live Women's Test Cricket</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/5bc7e7ba-46d2-5186-9492-ad2792dd81ea.jpg" />
   </programme>
-  <programme channel="ee_uk.409" start="20261209090000 +0100" stop="20261209093000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a309112f-53f4-5e5c-a4c8-8fdcf5f0f73d.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209090000 +0100" stop="20261209100000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/45b76795-6589-5906-83de-033413fc6926.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209090000 +0100" stop="20261209100000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/bbb44429-23ae-5331-ba5e-e2951edc9615.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209090000 +0100" stop="20261209093000 +0100">
-    <title lang="en">Premier League Legends</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e0627e6c-965b-5451-bd0f-7f87e3f327ac.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209093000 +0100" stop="20261209100000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/4dedd2cc-7b44-56be-a42e-316c3506a54d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209093000 +0100" stop="20261209100000 +0100">
-    <title lang="en">PL 100: Peter Crouch</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/065a1041-f1ed-5597-a442-b08ecb83b57e.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209100000 +0100" stop="20261209103000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a4336324-4438-51e7-baa1-8c90509fb863.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209100000 +0100" stop="20261209110000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7a6bad2d-2d0f-561b-9a24-c04973efc808.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209100000 +0100" stop="20261209110000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8616ad37-822f-5bcd-a137-8aee3f770d4b.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209100000 +0100" stop="20261209110000 +0100">
-    <title lang="en">Premier League Review</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/658d7fb1-177f-59a5-b33a-94cc2305b659.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209103000 +0100" stop="20261209110000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b91abaee-edb6-50ea-9067-d22bc0251ae8.jpg" />
-  </programme>
   <programme channel="virgin_uk.2265" start="20261209103000 +0100" stop="20261209163000 +0100">
-    <title lang="en">EFL 17/18: Fulham v QPR</title>
+    <title lang="en">This is Ultra HD</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261209110000 +0100" stop="20261209113000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7f94c02d-989c-5c37-a422-791699be901a.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209110000 +0100" stop="20261209120000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e8699134-f0ad-5d83-82c2-85aef2bf757d.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209110000 +0100" stop="20261209120000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/744a87b3-4caf-54a3-befb-19775700b3fd.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209110000 +0100" stop="20261209120000 +0100">
-    <title lang="en">Sky Sports FC</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/9ebd32ac-d11c-55c7-a646-aab6f1a8ed84.jpg" />
   </programme>
   <programme channel="ee_uk.450" start="20261209110000 +0100" stop="20261209205500 +0100">
     <title lang="en">This is TNT Sports 5</title>
@@ -199,89 +74,14 @@
     <title lang="en">This is TNT Sports 7</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="ee_uk.408" start="20261209111500 +0100" stop="20261209113000 +0100">
-    <title lang="en">Premier League Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e3e2892f-36d5-5ad1-be7a-8cf893216733.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261209113000 +0100" stop="20261209133000 +0100">
-    <title lang="en">Snooker UK Championship</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/29987853-edb6-5c88-a034-b285439b6b3e.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209113000 +0100" stop="20261209120000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/2c519aaf-f900-5947-b157-3839e3be004e.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209120000 +0100" stop="20261209123000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3380c05b-cf66-5dc3-a38b-1076816635a4.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209120000 +0100" stop="20261209130000 +0100">
-    <title lang="en">The Emirates FA Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b70b3b89-fa14-5662-ac02-2d18fffbfc06.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209120000 +0100" stop="20261209130000 +0100">
-    <title lang="en">The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/952d0a98-53bd-55db-86c0-9a0bf7f4a5bd.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209120000 +0100" stop="20261209130000 +0100">
-    <title lang="en">Sky Sports FC</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/9ebd32ac-d11c-55c7-a646-aab6f1a8ed84.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261209123000 +0100" stop="20261209130000 +0100">
-    <title lang="en">UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7926c2ed-61c2-5dbd-9121-a238e4029097.jpg" />
-  </programme>
   <programme channel="virgin_uk.2258" start="20261209123000 +0100" stop="20261209183000 +0100">
     <title lang="en">This is Ultra HD</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261209130000 +0100" stop="20261209140000 +0100">
-    <title lang="en">UEFA Champions League Highlights Show</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/65cfa3b6-f07a-5e96-b50e-262ed67197ff.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209130000 +0100" stop="20261209133000 +0100">
-    <title lang="en">ILT20 Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/dec64029-cdcd-5321-8c56-afa2b3a72092.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209130000 +0100" stop="20261209131500 +0100">
-    <title lang="en">The Gallagher PREM - The Wrap Up</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/847e0270-7e09-5fd1-8476-ddf393ddf70d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261209130000 +0100" stop="20261209140000 +0100">
-    <title lang="en">Premier League Review</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/658d7fb1-177f-59a5-b33a-94cc2305b659.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209131500 +0100" stop="20261209134500 +0100">
-    <title lang="en">The Breakdown</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/27471686-d0c9-5540-b704-047f4f1c1e79.jpg" />
   </programme>
   <programme channel="ee_uk.408" start="20261209133000 +0100" stop="20261209143000 +0100">
     <title lang="en">MotoGP Breakdown Show</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/61f12876-6d45-5d0b-b679-f2543dc49728.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261209133000 +0100" stop="20261209140000 +0100">
-    <title lang="en">Premier League Netbusters</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8b318243-6eac-5498-8d0b-84fd7d28676d.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261209134500 +0100" stop="20261209140000 +0100">
-    <title lang="en">TNT Sports Cricket Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/113018d1-880e-5b5d-a644-01407def57db.jpg" />
   </programme>
   <programme channel="ee_uk.409" start="20261209140000 +0100" stop="20261209160000 +0100">
     <title lang="en">Live UEFA Youth League</title>
@@ -4869,7 +4669,7 @@
     <icon src="https://tv.assets.pressassociation.io/770dd410-6154-5867-97f6-05bef053211b.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261215010000 +0100" stop="20261215070000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">MNF: Hull City v Spurs Highlights</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.410" start="20261215013000 +0100" stop="20261215020000 +0100">
@@ -5053,7 +4853,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme channel="virgin_uk.2265" start="20261215060000 +0100" stop="20261215120000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">SPFL 22/23: Dundee Utd v Dundee</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.409" start="20261215063000 +0100" stop="20261215070000 +0100">
@@ -5107,7 +4907,7 @@
     <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261215070000 +0100" stop="20261215130000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">PL: Fulham v Brentford Highlights</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.409" start="20261215073000 +0100" stop="20261215080000 +0100">
@@ -5369,7 +5169,7 @@
     <icon src="https://tv.assets.pressassociation.io/71b0f9a0-efa1-5aa3-9742-4ec9e2ea2e07.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261215130000 +0100" stop="20261215190000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">PL: Arsenal v Bournemouth Hlts</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.409" start="20261215133000 +0100" stop="20261215140000 +0100">
@@ -5571,7 +5371,7 @@
     <icon src="https://tv.assets.pressassociation.io/d3672491-751d-5e4d-8583-c2317ca87e2f.jpg" />
   </programme>
   <programme channel="virgin_uk.2265" start="20261215180000 +0100" stop="20261216000000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">Bundesliga Highlights</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.408" start="20261215183000 +0100" stop="20261215190000 +0100">
@@ -5615,7 +5415,7 @@
     <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261215190000 +0100" stop="20261215193000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">Premier League Review</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.409" start="20261215191500 +0100" stop="20261215194500 +0100">
@@ -5776,7 +5576,7 @@
     <icon src="https://tv.assets.pressassociation.io/3d814e02-2d72-5b1e-a47d-57dc19649f27.jpg" />
   </programme>
   <programme channel="virgin_uk.2258" start="20261215233000 +0100" stop="20261216003000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">Premier League Netbusters</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.409" start="20261215234500 +0100" stop="20261216001500 +0100">
@@ -5805,7 +5605,7 @@
     <icon src="https://tv.assets.pressassociation.io/4bbdec2b-13df-5c9f-8f96-2c60996ff008.jpg" />
   </programme>
   <programme channel="virgin_uk.2265" start="20261216000000 +0100" stop="20261216060000 +0100">
-    <title lang="en">This is Ultra HD</title>
+    <title lang="en">WSL: Crystal Palace v Man City</title>
     <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.408" start="20261216001500 +0100" stop="20261216011500 +0100">
