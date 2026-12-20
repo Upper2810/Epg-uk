@@ -48,177 +48,6 @@
     <url>https://virgintvgo.virginmedia.com/en/epg/initial</url>
     <display-name>SKY ULTRA 2</display-name>
   </channel>
-  <programme channel="ee_uk.452" start="20261220064500 +0100" stop="20261220133000 +0100">
-    <title lang="en">This is TNT Sports 7</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.433" start="20261220070000 +0100" stop="20261220150000 +0100">
-    <title lang="en">This Is TNT Sports Ultimate</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261220083000 +0100" stop="20261220140000 +0100">
-    <title lang="en">Live Test Cricket</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3d7b5207-91ff-5429-9c6e-6885194246f6.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261220120000 +0100" stop="20261220133000 +0100">
-    <title lang="en">This is TNT Sports 5</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261220120000 +0100" stop="20261220151500 +0100">
-    <title lang="en">Live: Scottish Premiership Football</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261220121500 +0100" stop="20261220133000 +0100">
-    <title lang="en">Live: Women's Alpine Skiing World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/0eb9675e-c757-5f18-a4aa-972d65496fd5.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261220123000 +0100" stop="20261220140000 +0100">
-    <title lang="en">Live WSL</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e4cb211e-adf6-53fd-81a8-e5bf35f09a46.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261220130000 +0100" stop="20261220140000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261220131500 +0100" stop="20261220143000 +0100">
-    <title lang="en">Live: Men's Alpine Skiing World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/850d810e-0708-5639-aa68-a57c927bbcfe.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261220131500 +0100" stop="20261220150000 +0100">
-    <title lang="en">Live: Ski Jumping World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/68950a40-f766-5275-af7a-9328aff9fe18.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261220131500 +0100" stop="20261220133000 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a5d711dc-dc3b-5ed4-86e6-d4b17ee7a997.jpg" />
-  </programme>
-  <programme channel="ee_uk.451" start="20261220131500 +0100" stop="20261220150000 +0100">
-    <title lang="en">Live: Ski Jumping World Cup: Engelberg - Women's HS 140</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261220133000 +0100" stop="20261220140000 +0100">
-    <title lang="en">Spirit of Yachting</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f1e750e2-36ae-5a6e-9f35-602ccaa3799e.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261220133000 +0100" stop="20261220141500 +0100">
-    <title lang="en">Live: IBSF World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/dfef7647-8e30-5265-a1b5-bdae2679dd78.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261220133000 +0100" stop="20261220141500 +0100">
-    <title lang="en">Live: Bobsleigh World Cup</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.452" start="20261220133000 +0100" stop="20261220150000 +0100">
-    <title lang="en">Live: Cyclo-Cross World Cup</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261220140000 +0100" stop="20261220170000 +0100">
-    <title lang="en">Live: Snooker Home Nations Series Scottish Open</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b251604f-576a-54a6-94bc-99d422aeef07.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261220140000 +0100" stop="20261220170000 +0100">
-    <title lang="en">Live PL: Nott'm Forest v Everton</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/16495d6e-5736-5607-8e11-b13f7655ffee.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261220140000 +0100" stop="20261220170000 +0100">
-    <title lang="en">Live PL: Brighton v Ipswich Town</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/69075e3b-e72e-5846-b1fe-49ab2969e434.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261220140000 +0100" stop="20261220170000 +0100">
-    <title lang="en">Live: Premier League</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.411" start="20261220141500 +0100" stop="20261220143000 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a5d711dc-dc3b-5ed4-86e6-d4b17ee7a997.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261220141500 +0100" stop="20261220150000 +0100">
-    <title lang="en">This is TNT Sports 5</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261220143000 +0100" stop="20261220150000 +0100">
-    <title lang="en">T100 Triathlon World Tour Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ff2a69bd-1e9a-5aaa-bc58-e1fa63c8a739.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261220143000 +0100" stop="20261220150000 +0100">
-    <title lang="en">ILT20 Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/0f4bf512-f913-54e0-be50-2ad8e12e1924.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261220150000 +0100" stop="20261220153000 +0100">
-    <title lang="en">T100 Triathlon World Tour Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/82e3b6a8-06f9-51bb-85b8-253e8a732228.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261220150000 +0100" stop="20261220160000 +0100">
-    <title lang="en">Live: IBSF World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/d750b4a9-4981-538b-a687-441242ca6dde.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261220150000 +0100" stop="20261220193000 +0100">
-    <title lang="en">Live: ILT20</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/39bc4140-cd41-5ebb-949b-a784e6fba1e7.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261220150000 +0100" stop="20261220151500 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3c34d90f-bedb-5e2c-a42f-ebb8ab31802d.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261220150000 +0100" stop="20261220163000 +0100">
-    <title lang="en">Live: Cyclo-Cross World Cup</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.451" start="20261220150000 +0100" stop="20261220154500 +0100">
-    <title lang="en">This is TNT Sports 6</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.452" start="20261220150000 +0100" stop="20261220163000 +0100">
-    <title lang="en">Live: Cyclo-Cross World Cup</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.433" start="20261220151500 +0100" stop="20261220153000 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b14b3a39-65b6-5372-8ea1-91ead00e72c4.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261220151500 +0100" stop="20261220183000 +0100">
-    <title lang="en">Live: Scottish Premiership Football</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261220153000 +0100" stop="20261220183000 +0100">
-    <title lang="en">Live: The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/af352e39-ae11-5b8a-b6cf-8902a16de291.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261220153000 +0100" stop="20261220183000 +0100">
-    <title lang="en">Live: The Gallagher PREM</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/af352e39-ae11-5b8a-b6cf-8902a16de291.jpg" />
-  </programme>
-  <programme channel="ee_uk.451" start="20261220154500 +0100" stop="20261220180000 +0100">
-    <title lang="en">Live: Ski Jumping World Cup: Engelberg - Men's HS 140</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.410" start="20261220160000 +0100" stop="20261220180000 +0100">
-    <title lang="en">Live: Ski Jumping World Cup</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8d3bb65d-efb2-5f8c-9feb-6212da0ef721.jpg" />
-  </programme>
   <programme channel="ee_uk.450" start="20261220163000 +0100" stop="20261220195000 +0100">
     <title lang="en">This is TNT Sports 5</title>
     <category lang="en">Sports</category>
@@ -226,11 +55,6 @@
   <programme channel="ee_uk.452" start="20261220163000 +0100" stop="20261221043000 +0100">
     <title lang="en">This is TNT Sports 7</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.409" start="20261220170000 +0100" stop="20261220180000 +0100">
-    <title lang="en">UCI Mountain Bike World Series Review</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/4a8eeba6-2288-5338-94b3-f30b733790ab.jpg" />
   </programme>
   <programme channel="ee_uk.419" start="20261220170000 +0100" stop="20261220203000 +0100">
     <title lang="en">Live PL: Arsenal v Manchester Utd</title>
@@ -246,53 +70,14 @@
     <title lang="en">Live: Premier League</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="ee_uk.409" start="20261220180000 +0100" stop="20261220183000 +0100">
-    <title lang="en">T100 Triathlon World Tour Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ff2a69bd-1e9a-5aaa-bc58-e1fa63c8a739.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261220180000 +0100" stop="20261220190000 +0100">
-    <title lang="en">Rolex Grand Slam</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/291e93aa-30e5-51b5-ad28-4d4c79f993a1.jpg" />
-  </programme>
   <programme channel="ee_uk.451" start="20261220180000 +0100" stop="20261221060000 +0100">
     <title lang="en">This is TNT Sports 6</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261220183000 +0100" stop="20261220190000 +0100">
-    <title lang="en">The Rugby Breakdown</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/98bf20a9-a166-55e5-b6f9-be0d859b38f4.jpg" />
   </programme>
   <programme channel="ee_uk.409" start="20261220183000 +0100" stop="20261220200000 +0100">
     <title lang="en">Ultimate Pool</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/61af4d54-1131-55b6-b9ec-59d16b721651.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261220183000 +0100" stop="20261220184500 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b14b3a39-65b6-5372-8ea1-91ead00e72c4.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261220183000 +0100" stop="20261220193000 +0100">
-    <title lang="en">Live NFL RedZone</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.433" start="20261220184500 +0100" stop="20261220190000 +0100">
-    <title lang="en">TNT Sports Ultimate Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3c34d90f-bedb-5e2c-a42f-ebb8ab31802d.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261220190000 +0100" stop="20261220193000 +0100">
-    <title lang="en">The Breakdown</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a4a3656c-c560-5b43-970d-014e944d5c1d.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261220190000 +0100" stop="20261220191500 +0100">
-    <title lang="en">TNT Sports Cricket Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/c2e63e6e-c05f-5715-9f27-2a4da3c65222.jpg" />
   </programme>
   <programme channel="ee_uk.433" start="20261220190000 +0100" stop="20261221070000 +0100">
     <title lang="en">This Is TNT Sports Ultimate</title>
