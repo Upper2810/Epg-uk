@@ -48,368 +48,19 @@
     <url>https://virgintvgo.virginmedia.com/en/epg/initial</url>
     <display-name>SKY ULTRA 2</display-name>
   </channel>
-  <programme channel="ee_uk.433" start="20261225190000 +0100" stop="20261226070000 +0100">
-    <title lang="en">This Is TNT Sports Ultimate</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261225230000 +0100" stop="20261226070000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261226000000 +0100" stop="20261226060000 +0100">
-    <title lang="en">This is Ultra HD</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.408" start="20261226001500 +0100" stop="20261226083000 +0100">
-    <title lang="en">Live Test Cricket</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/2659666a-d71f-5181-80fe-a37d5945d648.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261226010000 +0100" stop="20261226060000 +0100">
-    <title lang="en">This is TNT Sports 5</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.451" start="20261226010000 +0100" stop="20261226060000 +0100">
-    <title lang="en">This is TNT Sports 6</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.452" start="20261226010000 +0100" stop="20261226060000 +0100">
-    <title lang="en">This is TNT Sports 7</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.419" start="20261226021500 +0100" stop="20261226061500 +0100">
-    <title lang="en">Live NFL</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a64a6a6d-63af-54fb-9841-82c45f257299.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226034500 +0100" stop="20261226044500 +0100">
-    <title lang="en">MLB Classic</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7fda4be8-66ba-506a-97b3-c06d0e9ce2af.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226043000 +0100" stop="20261226060000 +0100">
-    <title lang="en">Ultimate Pool</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/29b592a8-1874-52aa-ac39-6d161ac4a81b.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226043000 +0100" stop="20261226050000 +0100">
-    <title lang="en">UFC Fight Flashback</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/60cca234-0191-5f01-823a-cd13d630b320.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226043000 +0100" stop="20261226044500 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/895d9a0a-8be7-5df2-866a-b5aa6dcc4771.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226044500 +0100" stop="20261226054500 +0100">
-    <title lang="en">MLB Classic</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ed840fec-4b74-5c1c-afbd-d8a6ab98c36c.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226044500 +0100" stop="20261226050000 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f277093c-98c8-5581-acd9-c2878c70a5fd.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226050000 +0100" stop="20261226053000 +0100">
-    <title lang="en">UFC Fight Flashback</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a531154d-062d-566c-a948-e24b6ab95d5d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226050000 +0100" stop="20261226060000 +0100">
-    <title lang="en">Premier League Best Goals</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f47b2e97-7e23-59aa-ae7a-5fa640c1bb86.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226053000 +0100" stop="20261226060000 +0100">
-    <title lang="en">UEFA Champions League - Stories of the Finals</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/85245f18-781b-51f9-af19-61183c64b852.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226054500 +0100" stop="20261226070000 +0100">
-    <title lang="en">MLB Classic</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/18bf8bb8-505e-5c73-931e-fc6dee597980.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226060000 +0100" stop="20261226070000 +0100">
-    <title lang="en">Fishing: On the Bank</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ec93e2fd-6a19-5662-ab38-26aebd165bbb.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226060000 +0100" stop="20261226070000 +0100">
-    <title lang="en">World Rally Raid Championship</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/721defe9-5e8d-5e5d-bfac-0a89350de7bd.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226060000 +0100" stop="20261226063000 +0100">
-    <title lang="en">Premier League Legends</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/72831f24-709a-5131-b7fe-44088982bcb7.jpg" />
-  </programme>
-  <programme channel="ee_uk.450" start="20261226060000 +0100" stop="20261226130000 +0100">
-    <title lang="en">This is TNT Sports 5</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.451" start="20261226060000 +0100" stop="20261226130000 +0100">
-    <title lang="en">This is TNT Sports 6</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.452" start="20261226060000 +0100" stop="20261226130000 +0100">
-    <title lang="en">This is TNT Sports 7</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261226060000 +0100" stop="20261226120000 +0100">
-    <title lang="en">EFL Cup Best Goals: 2025/26</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.419" start="20261226061500 +0100" stop="20261226070000 +0100">
-    <title lang="en">Sky Sports News</title>
-    <category lang="en">News</category>
-    <icon src="https://tv.assets.pressassociation.io/73302b6e-6012-5a9c-be81-8898cf77c512.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226063000 +0100" stop="20261226070000 +0100">
-    <title lang="en">Premier League 100 Club</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/78ccf343-c704-5340-b460-93d16db19bc4.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226070000 +0100" stop="20261226073000 +0100">
-    <title lang="en">Premier League Preview</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/1b6c8747-41ce-5c1b-92a0-79ac0a159268.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226070000 +0100" stop="20261226073000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3a98a343-ebf6-599f-8624-3fdb16173af3.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226070000 +0100" stop="20261226080000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f808102c-63dd-5045-b5c1-25146e2fba87.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261226070000 +0100" stop="20261226080000 +0100">
-    <title lang="en">Sky Sports News</title>
-    <category lang="en">News</category>
-    <icon src="https://tv.assets.pressassociation.io/73302b6e-6012-5a9c-be81-8898cf77c512.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226070000 +0100" stop="20261226071500 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/9bfaf281-10be-56d3-b2cd-e98b595c7037.jpg" />
-  </programme>
-  <programme channel="ee_uk.433" start="20261226070000 +0100" stop="20261226120000 +0100">
-    <title lang="en">This Is TNT Sports Ultimate</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2258" start="20261226070000 +0100" stop="20261226110000 +0100">
-    <title lang="en">PL Greatest: Sheff Weds/Man U 1998</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.420" start="20261226071500 +0100" stop="20261226073000 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/181f3b65-1936-5a58-a28b-7b7407a2ff06.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226073000 +0100" stop="20261226080000 +0100">
-    <title lang="en">The Fantasy Show</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e6191450-bd18-512a-9913-5057b2605943.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226073000 +0100" stop="20261226080000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/88228d7b-c55d-51e5-a2ee-5b381dc6936d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226073000 +0100" stop="20261226074500 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7effc610-ef52-500b-b505-625df8bbef74.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226074500 +0100" stop="20261226080000 +0100">
-    <title lang="en">PL Greatest Games</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/03ee6290-5bb4-54d4-b651-cb72ae7c8fd8.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226080000 +0100" stop="20261226083000 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b3b858ab-15e1-5c16-91c7-eee7c6d51203.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226080000 +0100" stop="20261226083000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/0a573de0-277a-54e7-aff9-1e921179ac91.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226080000 +0100" stop="20261226090000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/310374c7-9099-5d42-a6f8-66652f9279f1.jpg" />
-  </programme>
-  <programme channel="ee_uk.419" start="20261226080000 +0100" stop="20261226130000 +0100">
-    <title lang="en">Live Test Cricket</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a62e342b-a1af-556b-899c-3d9f88c66447.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226080000 +0100" stop="20261226083000 +0100">
-    <title lang="en">Transfer 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/fdfad5ca-de34-53b8-b2a9-24e661fd51ea.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261226083000 +0100" stop="20261226093000 +0100">
-    <title lang="en">International T20 Cricket Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/610db059-69a5-5b73-a229-8ffa520c996c.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226083000 +0100" stop="20261226090000 +0100">
-    <title lang="en">Serie A - Full Impact</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/c64aefdf-3137-5358-b409-6bd142f994ae.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226083000 +0100" stop="20261226090000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b1ad8253-3a00-50e0-a120-8043e280ae7d.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226083000 +0100" stop="20261226090000 +0100">
-    <title lang="en">Premier League 360</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/941c8e46-edd7-5155-9f29-312b26925b39.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226090000 +0100" stop="20261226093000 +0100">
-    <title lang="en">Premier League Stories</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/1b882304-2823-573f-9230-42f8aa4a8734.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226090000 +0100" stop="20261226093000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/2abbacc8-3c13-5662-9001-5eb007b1d391.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226090000 +0100" stop="20261226100000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/7b0d6f53-14da-5c39-9663-c7ddb89f3925.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226090000 +0100" stop="20261226100000 +0100">
-    <title lang="en">Sky Sports Breakfast</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/19a5e2f0-045a-5764-91b7-2d32637c732b.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261226093000 +0100" stop="20261226114500 +0100">
-    <title lang="en">Live A-League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/f5b5e591-f417-58be-9ffc-1d7809412fc6.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226093000 +0100" stop="20261226100000 +0100">
-    <title lang="en">Premier League - The Big Interview</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3a14214b-11d3-50ef-8403-e3f049a3b052.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226093000 +0100" stop="20261226100000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/a2d74399-1a20-5239-b815-7a9d7c21175b.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226100000 +0100" stop="20261226103000 +0100">
-    <title lang="en">Premier League Preview</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/1b6c8747-41ce-5c1b-92a0-79ac0a159268.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226100000 +0100" stop="20261226103000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/30b073b5-2dd4-5ee9-ac8e-78d4a4e37fd1.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226100000 +0100" stop="20261226110000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/04b8b897-efcc-5bc5-8429-d6e61f5a0ac2.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226100000 +0100" stop="20261226110000 +0100">
-    <title lang="en">Saturday Social</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ebfe3f32-b009-5ef4-aa7d-73e75a5b30c1.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226103000 +0100" stop="20261226110000 +0100">
-    <title lang="en">The Fantasy Show</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/e6191450-bd18-512a-9913-5057b2605943.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226103000 +0100" stop="20261226110000 +0100">
-    <title lang="en">The Football Archives: UEFA Champions League</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ea359ea6-ba48-57c2-9a4e-834aff9522c7.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226110000 +0100" stop="20261226113000 +0100">
-    <title lang="en">TNT Sports Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/b3b858ab-15e1-5c16-91c7-eee7c6d51203.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226110000 +0100" stop="20261226111500 +0100">
-    <title lang="en">Under the Lights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/04cff63d-d779-5481-b424-f7eed29e2133.jpg" />
-  </programme>
-  <programme channel="ee_uk.411" start="20261226110000 +0100" stop="20261226120000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/8c747760-32bd-5ab3-9cf9-088c7f2bdb13.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226110000 +0100" stop="20261226120000 +0100">
-    <title lang="en">Soccer Saturday Pre-Match</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3ff5385a-97fa-5fc6-96de-1b1b08961878.jpg" />
-  </programme>
   <programme channel="virgin_uk.2258" start="20261226110000 +0100" stop="20261226170000 +0100">
-    <title lang="en">WHOOP Soccer Saturday Pre-Match</title>
+    <title lang="en">This is Ultra HD</title>
     <category lang="en">Sports</category>
-  </programme>
-  <programme channel="ee_uk.410" start="20261226111500 +0100" stop="20261226114500 +0100">
-    <title lang="en">Cycling</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3e1a1779-87d5-5a13-bb0f-92451700ed94.jpg" />
-  </programme>
-  <programme channel="ee_uk.409" start="20261226113000 +0100" stop="20261226123000 +0100">
-    <title lang="en">Fishing: On the Bank</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/ec93e2fd-6a19-5662-ab38-26aebd165bbb.jpg" />
-  </programme>
-  <programme channel="ee_uk.408" start="20261226114500 +0100" stop="20261226120000 +0100">
-    <title lang="en">Premier League Reload</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/5da77f15-d478-5c3f-9ca2-2dd77027b47c.jpg" />
-  </programme>
-  <programme channel="ee_uk.410" start="20261226114500 +0100" stop="20261226121500 +0100">
-    <title lang="en">SailGP - Racing on the Edge</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/9480318c-88f1-5fe6-8409-ba2532549abb.jpg" />
   </programme>
   <programme channel="ee_uk.408" start="20261226120000 +0100" stop="20261226160000 +0100">
     <title lang="en">Live PL: Aston Villa v Leeds Utd</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/38b75a3f-04c9-5d30-9777-7ec5c68de3a6.jpg" />
   </programme>
-  <programme channel="ee_uk.411" start="20261226120000 +0100" stop="20261226130000 +0100">
-    <title lang="en">MotoGP Highlights</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/c8c7a54b-1d62-5d4e-ae8d-e6380247b794.jpg" />
-  </programme>
-  <programme channel="ee_uk.420" start="20261226120000 +0100" stop="20261226130000 +0100">
-    <title lang="en">Soccer Saturday Pre-Match</title>
-    <category lang="en">Sports</category>
-    <icon src="https://tv.assets.pressassociation.io/3ff5385a-97fa-5fc6-96de-1b1b08961878.jpg" />
-  </programme>
   <programme channel="ee_uk.433" start="20261226120000 +0100" stop="20261226160000 +0100">
     <title lang="en">Live PL: Aston Villa v Leeds Utd</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/38b75a3f-04c9-5d30-9777-7ec5c68de3a6.jpg" />
-  </programme>
-  <programme channel="virgin_uk.2265" start="20261226120000 +0100" stop="20261226130000 +0100">
-    <title lang="en">EFL Cup QF: Liverpool v B'mouth</title>
-    <category lang="en">Sports</category>
   </programme>
   <programme channel="ee_uk.410" start="20261226121500 +0100" stop="20261226134500 +0100">
     <title lang="en">Ultimate Pool</title>
@@ -5303,5 +4954,2317 @@
     <title lang="en">UEFA Champions League - Classics</title>
     <category lang="en">Sports</category>
     <icon src="https://tv.assets.pressassociation.io/28faa0cf-9499-51f8-a538-d90e5c8e908e.jpg" />
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101061500 +0100" channel="ee_uk.419">
+    <title lang="en">Live: NFL Ravens @ Bengals</title>
+    <desc lang="en">The Cincinnati Bengals take on the Baltimore Ravens to get week 17 of the 2026 NFL underway.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">American Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5928c492-8b00-4ec1-a6e3-dfe11e862d61/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5928c492-8b00-4ec1-a6e3-dfe11e862d61/3-4" />
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="ee_uk.408">
+    <title lang="en">Sale Sharks v Gloucester Rugby</title>
+    <desc lang="en">Sale Sharks welcome Gloucester Rugby to the CorpAcq Stadium for a Boxing Day clash in the Gallagher PREM.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c0cbc47c-c2eb-4973-8d1e-eeabe48b723f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/c0cbc47c-c2eb-4973-8d1e-eeabe48b723f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101013000 +0100" channel="ee_uk.409">
+    <title lang="en">Arsenal v Juventus 2001/02</title>
+    <desc lang="en">A look back at the 2001/02 UEFA Champions League group stage clash at Highbury between Arsenal and an imperious Juventus side featuring Pavel Nedved and Alessandro del Piero.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/92a68e2a-f399-4205-b0b3-a16e5b17ee74/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/92a68e2a-f399-4205-b0b3-a16e5b17ee74/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101023000 +0100" channel="ee_uk.410">
+    <title lang="en">Ultimate Pool</title>
+    <desc lang="en">The Ultimate Pool 36Vegas Women's Champions League concludes, as the four semi finalists seek to lift the trophy in this inaugural competition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/28cd6227-d03b-439e-ac1c-63238159ab55/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/28cd6227-d03b-439e-ac1c-63238159ab55/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101020000 +0100" channel="ee_uk.409">
+    <title lang="en">Barcelona v Real Madrid 2001/02</title>
+    <desc lang="en">We revisit the first leg of the 2001/02 UEFA Champions League semi-final between Barcelona and Real Madrid, who were chasing their first win at the Nou Camp for almost 19 years.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3d1d98e3-52de-4355-915c-2e96f5f99d56/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3d1d98e3-52de-4355-915c-2e96f5f99d56/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101040000 +0100" channel="ee_uk.411">
+    <title lang="en">MLB World Series - Game 5</title>
+    <desc lang="en">Action from game five at Tropicana Field. Can Tampa Bay Rays keep their World Series dream alive, or will the Milwaukee Brewers lift the title for the first time?</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/110993ac-3ff1-49b0-a2ba-b4030bbcf145/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/110993ac-3ff1-49b0-a2ba-b4030bbcf145/3-4" />
+    <episode-num system="xmltv_ns">2025.226.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="ee_uk.408">
+    <title lang="en">Exeter Chiefs v Saracens</title>
+    <desc lang="en">Exeter Chiefs welcome old rivals Saracens to Sandy Park for a festive Gallagher PREM showdown.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0b4064e2-ea0f-4501-9e7a-768386e7e8df/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0b4064e2-ea0f-4501-9e7a-768386e7e8df/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101023000 +0100" channel="ee_uk.409">
+    <title lang="en">Feyenoord v Newcastle 2002/03</title>
+    <desc lang="en">We revisit the 2002/03 UEFA Champions League group stage tie between Feyenoord and Newcastle in Rotterdam. The Toon had to win to secure a place in the competition's second phase.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/cdd437ca-9554-4efa-a862-a4eafb42acc7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/cdd437ca-9554-4efa-a862-a4eafb42acc7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101021500 +0100" stop="20270101041500 +0100" channel="ee_uk.420">
+    <title lang="en">PL Retro: Liverpool v Chelsea 2014</title>
+    <desc lang="en">Relive the classic clash between Liverpool and Chelsea from the 2013-14 season at Anfield. The Reds needed to win to stay on track for a first Premier League title.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/989201e0-5676-4d0c-9d73-0cdb43b8e2af/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/989201e0-5676-4d0c-9d73-0cdb43b8e2af/3-4" />
+    <episode-num system="xmltv_ns">.367.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101023000 +0100" stop="20270101030000 +0100" channel="ee_uk.409">
+    <title lang="en">Arsenal v Chelsea 2003/04</title>
+    <desc lang="en">A look back at the second leg of the 2003/04 UEFA Champions League quarter-final between Arsenal and Chelsea at Highbury. The visitors had not beaten the Gunners in five years.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a82e9b97-2bb7-4024-8109-a0a41d302e2c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a82e9b97-2bb7-4024-8109-a0a41d302e2c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101023000 +0100" stop="20270101040000 +0100" channel="ee_uk.410">
+    <title lang="en">Ultimate Pool</title>
+    <desc lang="en">The Ultimate Pool 36Vegas Pairs Cup continues into the Super 8 stage, where four previous group winners will battle it out for two precious Finals Night spots.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b446efa1-5e82-40f0-8d34-b519834f54db/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/b446efa1-5e82-40f0-8d34-b519834f54db/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="ee_uk.408">
+    <title lang="en">Bath Rugby v Leicester Tigers</title>
+    <desc lang="en">Bath Rugby welcome Leicester Tigers to The Rec for a festive Gallagher PREM showdown between two of English rugby's biggest names.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/08a5e8a1-5412-4dd1-b80d-f3e9c70de21f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/08a5e8a1-5412-4dd1-b80d-f3e9c70de21f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="ee_uk.409">
+    <title lang="en">Man Utd v Fenerbahce 2004/05</title>
+    <desc lang="en">We revisit the 2004/05 UEFA Champions League group stage tie between Manchester United and Fenerbahce at Old Trafford. The match saw Wayne Rooney make his highly anticipated debut.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/eeb25548-ea8f-4db0-822a-614656e351db/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/eeb25548-ea8f-4db0-822a-614656e351db/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Diegem</title>
+    <desc lang="en">Diegem hosts the Superprestige's final race of 2026 as the women's elite field takes on the floodlit course through the village in the series' seventh round.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8b146eac-138e-4fa6-bc44-ba40d6bd75cf/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8b146eac-138e-4fa6-bc44-ba40d6bd75cf/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="ee_uk.408">
+    <title lang="en">Harlequins v Northampton Saints</title>
+    <desc lang="en">Harlequins face reigning champions Northampton Saints at Allianz Stadium as the Gallagher PREM takes centre stage at Big Game 18.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1226cb61-bca4-43e7-8692-3ee8ca8b6c83/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1226cb61-bca4-43e7-8692-3ee8ca8b6c83/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101043000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Diegem</title>
+    <desc lang="en">Action from the 50th edition of the Diegem Cross, as the men's elite field brings the curtain down on the famous night race through the village under the lights.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e3d8ba48-9f7b-4f74-ae5c-ff2f066652f6/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/e3d8ba48-9f7b-4f74-ae5c-ff2f066652f6/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101053000 +0100" channel="ee_uk.410">
+    <title lang="en">Ultimate Pool</title>
+    <desc lang="en">The Ultimate Pool 36Vegas Pairs Cup continues into the Super 8 stage, where four previous group winners will battle it out for the final two Finals Night spots.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b33f7346-8ccd-465c-8309-a8aa7c8dc3d2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/b33f7346-8ccd-465c-8309-a8aa7c8dc3d2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="ee_uk.411">
+    <title lang="en">NWSL: Washington v Utah</title>
+    <desc lang="en">Action from the National Women's Soccer League semi-final between Washington Spirit and Utah Royals FC at Audi Field.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/48c44180-cd93-4b6f-bd76-200dcd8446b9/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/48c44180-cd93-4b6f-bd76-200dcd8446b9/3-4" />
+    <episode-num system="xmltv_ns">2025.119.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101041500 +0100" stop="20270101043000 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games: Ars v AV 19/20</title>
+    <desc lang="en">A look at some memorable matches in the Premier League. Here, Arsenal take on Aston Villa in a back-and-forth encounter early in the 2019-2020 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/959564a3-2b02-4de2-92c5-dd93bb48c981/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/959564a3-2b02-4de2-92c5-dd93bb48c981/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101043000 +0100" stop="20270101044500 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games: Sheff U v Man U</title>
+    <desc lang="en">A look at some memorable matches in the Premier League. Here, Sheffield United and Manchester United met in an instant classic in the 2019-2020 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4240ccfd-59a6-4372-bcc9-853aaaec245d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4240ccfd-59a6-4372-bcc9-853aaaec245d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101043000 +0100" stop="20270101053000 +0100" channel="ee_uk.409">
+    <title lang="en">Fishing: On the Bank</title>
+    <desc lang="en">Hughesey dives beneath the surface to see what really happens when you cast. Then Fordy heads to a rather special trout stillwater, 1000 feet above sea level on Exmoor.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fishing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/3-4" />
+    <episode-num system="xmltv_ns">25.18.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101044500 +0100" stop="20270101050000 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games: Liv v Man City</title>
+    <desc lang="en">Relive a classic Premier League clash, as Jurgen Klopp's rampant Liverpool side take on defending champions Manchester City in the 2019-2020 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e93a5898-1573-40c4-ae44-be588b2fccd7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/e93a5898-1573-40c4-ae44-be588b2fccd7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="ee_uk.420">
+    <title lang="en">Best Premier League Goals 99/00</title>
+    <desc lang="en">Relive some classic action from the Premier League archive.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1d53f1c5-b3a5-3952-8d83-31559623a86e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1d53f1c5-b3a5-3952-8d83-31559623a86e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101070000 +0100" channel="ee_uk.408">
+    <title lang="en">Live: Auckland FC v Adelaide Utd</title>
+    <desc lang="en">Action from the A-League, the top flight in Australia.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/67caa5cb-856f-4fb7-90f1-e5c1b49fd04f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/67caa5cb-856f-4fb7-90f1-e5c1b49fd04f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="ee_uk.411">
+    <title lang="en">NWSL: Gotham FC v Kansas City</title>
+    <desc lang="en">Action from the National Women's Soccer League semi-final clash between Gotham FC and Kansas City Current at Icahn Stadium.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/894e6d32-33fa-4e59-919e-cfe0d426bbbf/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/894e6d32-33fa-4e59-919e-cfe0d426bbbf/3-4" />
+    <episode-num system="xmltv_ns">2025.120.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101053000 +0100" stop="20270101063000 +0100" channel="ee_uk.409">
+    <title lang="en">Harlequins Women v Loughborough W</title>
+    <desc lang="en">Harlequins Women face Loughborough Lightning Women at Allianz Stadium as the sides meet in the JAECOO PWR as part of Big Game 18.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/35e20029-f5d8-4434-aebf-ef84800f7ef5/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/35e20029-f5d8-4434-aebf-ef84800f7ef5/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101053000 +0100" stop="20270101070000 +0100" channel="ee_uk.410">
+    <title lang="en">Ultimate Pool</title>
+    <desc lang="en">The Ultimate Pool 36Vegas Pairs Cup concludes for 2026 - which one of the final four will be crowned champion?</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0186c964-1943-4239-a83d-2b0fe1e34df0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0186c964-1943-4239-a83d-2b0fe1e34df0/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101063000 +0100" channel="ee_uk.420">
+    <title lang="en">PL Legends: Zola</title>
+    <desc lang="en">Series profiling some of the greatest players to grace the Premier League. Here the focus is on former Chelsea forward Gianfranco Zola.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1aff857c-748b-43fb-9745-7a729ed82090/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1aff857c-748b-43fb-9745-7a729ed82090/3-4" />
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="ee_uk.411">
+    <title lang="en">NWSL Final: Washington v Kansas</title>
+    <desc lang="en">Action from the 2026 NWSL Championship final between Adrian Gonzalez's Washington Spirit and Chris Armas' Kansas City Current at Audi Field.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1c60bb63-1341-4d64-b161-2fdcb4bd02f2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1c60bb63-1341-4d64-b161-2fdcb4bd02f2/3-4" />
+    <episode-num system="xmltv_ns">2025.122.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101061500 +0100" stop="20270101070000 +0100" channel="ee_uk.419">
+    <title lang="en">Live United Cup Tennis: CRO v KAZ</title>
+    <desc lang="en">The 2027 United Cup gets underway with group-stage action from Perth as the Croatian pair of Donna Vekic and Dino Prizmic feature against Kazakhs Yulia Putintseva and Aleksandr Shevchenko.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Tennis</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4511f228-d218-482d-af47-dda7efff1ae9/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4511f228-d218-482d-af47-dda7efff1ae9/3-4" />
+    <episode-num system="xmltv_ns">.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101063000 +0100" stop="20270101070000 +0100" channel="ee_uk.420">
+    <title lang="en">PL 100: Thierry Henry</title>
+    <desc lang="en">In the final episode of PL100 we sit down with Arsenal legend Thierry Henry who scored 175 goals in 258 appearances in the English Premier League.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/45ef54cf-b472-454b-8dd1-068b963c1a0e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/45ef54cf-b472-454b-8dd1-068b963c1a0e/3-4" />
+    <episode-num system="xmltv_ns">1.88.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101063000 +0100" stop="20270101064500 +0100" channel="ee_uk.409">
+    <title lang="en">UCL Stories of the Finals</title>
+    <desc lang="en">Take a look back at the 2008 Champions League final between Manchester United and Chelsea. John Terry missed a decisive shoot-out penalty as Manchester United claimed the trophy.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4cd49846-9d88-383e-b770-00df647e7a77/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4cd49846-9d88-383e-b770-00df647e7a77/3-4" />
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101064500 +0100" stop="20270101070000 +0100" channel="ee_uk.409">
+    <title lang="en">Premier League Reload</title>
+    <desc lang="en">A look back at matchday 18 as the Premier League's festive schedule continues, with Aston Villa v Liverpool and Everton v Man City among the midweek fixtures.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/995c35da-36bf-40f8-9eec-558da1c50355/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/995c35da-36bf-40f8-9eec-558da1c50355/3-4" />
+    <episode-num system="xmltv_ns">25.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Celtic's Invincibles</title>
+    <desc lang="en">Go behind the scenes of Celtic's remarkable 2016-2017 campaign in the SPFL Premiership, in which they completed their title-winning season without losing a league match.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/ba93a061-2132-4be0-9a57-a790ae2aaa3f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/ba93a061-2132-4be0-9a57-a790ae2aaa3f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101071500 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games:Spurs/Chelsea 08</title>
+    <desc lang="en">Relive a classic match from the Premier League. Here, Spurs and Chelsea go head-to-head at White Hart Lane in an end-to-end encounter that produced eight goals.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/10c4a5ef-d98f-41ca-8ad9-30bb8cdbce31/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/10c4a5ef-d98f-41ca-8ad9-30bb8cdbce31/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101071500 +0100" channel="virgin_uk.2258">
+    <title lang="en">PL Greatest Games:Spurs/Chelsea 08</title>
+    <desc lang="en">Relive a classic match from the Premier League. Here, Spurs and Chelsea go head-to-head at White Hart Lane in an end-to-end encounter that produced eight goals.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/10c4a5ef-d98f-41ca-8ad9-30bb8cdbce31/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/10c4a5ef-d98f-41ca-8ad9-30bb8cdbce31/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101100000 +0100" channel="ee_uk.419">
+    <title lang="en">Live United Cup Tennis: CRO v KAZ</title>
+    <desc lang="en">The opening session of the 2027 United Cup continues in Perth as Croatia and Kazakhstan compete in mixed-doubles action.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Tennis</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4511f228-d218-482d-af47-dda7efff1ae9/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4511f228-d218-482d-af47-dda7efff1ae9/3-4" />
+    <episode-num system="xmltv_ns">.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="ee_uk.408">
+    <title lang="en">Premier League Review</title>
+    <desc lang="en">A look back at matchday 18 of the Premier League, including Man United v Sunderland, Aston Villa v Liverpool, Fulham v Arsenal, and Everton v Man City.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/361c2561-cd97-49b7-a979-1819e06ffc2a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/361c2561-cd97-49b7-a979-1819e06ffc2a/3-4" />
+    <episode-num system="xmltv_ns">25.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101090000 +0100" channel="ee_uk.409">
+    <title lang="en">Live: Newcastle W v Wellington W</title>
+    <desc lang="en">Stephen Hoyle's Newcastle Jets host Bev Priestman's Wellington Phoenix at Maitland Sportsground, looking to avenge a 5-1 defeat in the sides' last meeting.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7d090eb1-c2b0-4a93-b8fe-364a52ecf87e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/7d090eb1-c2b0-4a93-b8fe-364a52ecf87e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101090000 +0100" channel="ee_uk.410">
+    <title lang="en">Australia v NZ - 3rd Test Review</title>
+    <desc lang="en">A look back at the Boxing Day Test between Australia and New Zealand at the MCG, the third match of the first four-Test Trans-Tasman Trophy series.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101073000 +0100" channel="ee_uk.411">
+    <title lang="en">Ski Jumping World Cup</title>
+    <desc lang="en">The inaugural women's Four Hills Tournament continues in Garmisch-Partenkirchen with the HS142 competition at the iconic Olympic ski jumping hill.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/56004b30-1da4-40ef-98a2-1ae83951233c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/56004b30-1da4-40ef-98a2-1ae83951233c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101071500 +0100" stop="20270101073000 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games:Man Utd/Man City</title>
+    <desc lang="en">A chance to relive some classic action from the Premier League. Here, a memorable Manchester derby at Old Trafford back in the 2011-12 season that saw a six-goal Man City run rampant.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/57dc29a8-c254-40e9-9c86-cf96e18d4a71/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/57dc29a8-c254-40e9-9c86-cf96e18d4a71/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101071500 +0100" stop="20270101073000 +0100" channel="virgin_uk.2258">
+    <title lang="en">PL Greatest Games:Man Utd/Man City</title>
+    <desc lang="en">A chance to relive some classic action from the Premier League. Here, a memorable Manchester derby at Old Trafford back in the 2011-12 season that saw a six-goal Man City run rampant.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/57dc29a8-c254-40e9-9c86-cf96e18d4a71/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/57dc29a8-c254-40e9-9c86-cf96e18d4a71/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101074500 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games:Man U/Arsenal 01</title>
+    <desc lang="en">A chance to relive some classic action from the Premier League. Here, Manchester United versus Arsenal back in the 2000-01 season in a one-sided game that saw seven goals.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/826afae4-89db-401d-93c9-b6ef050e79fc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/826afae4-89db-401d-93c9-b6ef050e79fc/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101074500 +0100" channel="virgin_uk.2258">
+    <title lang="en">PL Greatest Games:Man U/Arsenal 01</title>
+    <desc lang="en">A chance to relive some classic action from the Premier League. Here, Manchester United versus Arsenal back in the 2000-01 season in a one-sided game that saw seven goals.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/826afae4-89db-401d-93c9-b6ef050e79fc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/826afae4-89db-401d-93c9-b6ef050e79fc/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101080000 +0100" channel="ee_uk.411">
+    <title lang="en">Ski Jumping World Cup</title>
+    <desc lang="en">The men's Four Hills Tournament heads to Garmisch-Partenkirchen as the world's leading ski jumpers bid to qualify for a place in the HS142 competition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4611d280-8095-438d-9ff9-6f9233fab71e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4611d280-8095-438d-9ff9-6f9233fab71e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101074500 +0100" stop="20270101080000 +0100" channel="ee_uk.420">
+    <title lang="en">PL Greatest Games: L'pool/Newc 96</title>
+    <desc lang="en">A chance to relive a classic match from the Premier League. Here, rewind to the seven-goal thriller between Liverpool and Newcastle United at Anfield back in the 1995-96 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3aff9fa4-ceb9-4878-90be-4d372f6c6801/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3aff9fa4-ceb9-4878-90be-4d372f6c6801/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101074500 +0100" stop="20270101080000 +0100" channel="virgin_uk.2258">
+    <title lang="en">PL Greatest Games: L'pool/Newc 96</title>
+    <desc lang="en">A chance to relive a classic match from the Premier League. Here, rewind to the seven-goal thriller between Liverpool and Newcastle United at Anfield back in the 1995-96 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3aff9fa4-ceb9-4878-90be-4d372f6c6801/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3aff9fa4-ceb9-4878-90be-4d372f6c6801/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Bundesliga: Midseason Review</title>
+    <desc lang="en">As the German Bundesliga pauses for its winter break, find out what's happened in the first half of the 2026-27 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d218ad7c-3652-4a13-8472-0b1ddd5ed877/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d218ad7c-3652-4a13-8472-0b1ddd5ed877/3-4" />
+    <episode-num system="xmltv_ns">.1.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="ee_uk.420">
+    <title lang="en">Arsenal Champions Show</title>
+    <desc lang="en">A look at Arsenal's 2025-26 Premier League-winning campaign.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dc6d976e-c8b5-4bab-98f0-42291fcd7557/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dc6d976e-c8b5-4bab-98f0-42291fcd7557/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Arsenal Champions Show</title>
+    <desc lang="en">A look at Arsenal's 2025-26 Premier League-winning campaign.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dc6d976e-c8b5-4bab-98f0-42291fcd7557/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dc6d976e-c8b5-4bab-98f0-42291fcd7557/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101083000 +0100" channel="ee_uk.408">
+    <title lang="en">The Big Interview: Ashley Cole</title>
+    <desc lang="en">Legendary defender Ashley Cole reflects on a glittering career that saw him lift two Premier League titles at Arsenal and another at Chelsea.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8bb266b1-2fbf-4b14-8cc3-7e0c68c1975b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8bb266b1-2fbf-4b14-8cc3-7e0c68c1975b/3-4" />
+    <episode-num system="xmltv_ns">25.20.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="ee_uk.411">
+    <title lang="en">Harlequins Women v Loughborough W</title>
+    <desc lang="en">Harlequins Women face Loughborough Lightning Women at Allianz Stadium as the sides meet in the JAECOO PWR as part of Big Game 18.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/35e20029-f5d8-4434-aebf-ef84800f7ef5/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/35e20029-f5d8-4434-aebf-ef84800f7ef5/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101083000 +0100" stop="20270101090000 +0100" channel="ee_uk.408">
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/3-4" />
+    <episode-num system="xmltv_ns">25.51.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101093000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL League One Goals Show</title>
+    <desc lang="en">A round-up of the Sky Bet League One goals from the latest batch of fixtures during the 2026-27 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1e3a3393-b4c7-48ed-b490-69b09c4246ce/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1e3a3393-b4c7-48ed-b490-69b09c4246ce/3-4" />
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101093000 +0100" channel="ee_uk.420">
+    <title lang="en">Newcastle: The Entertainers</title>
+    <desc lang="en">With new interviews with David Ginola, Les Ferdinand, Andrew Cole and more, explore the fascinating history of Kevin Keegan's exhilarating Newcastle United side during the 1990s.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a24fe4e4-13b7-4141-8bce-5eb64235af35/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a24fe4e4-13b7-4141-8bce-5eb64235af35/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101093000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Newcastle: The Entertainers</title>
+    <desc lang="en">With new interviews with David Ginola, Les Ferdinand, Andrew Cole and more, explore the fascinating history of Kevin Keegan's exhilarating Newcastle United side during the 1990s.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a24fe4e4-13b7-4141-8bce-5eb64235af35/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a24fe4e4-13b7-4141-8bce-5eb64235af35/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="ee_uk.408">
+    <title lang="en">Live: Western Sydney v Macarthur</title>
+    <desc lang="en">Action from the A-League, the top flight in Australia.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/44122e0f-4868-42fa-9eb1-11e8918d821f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/44122e0f-4868-42fa-9eb1-11e8918d821f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101093000 +0100" channel="ee_uk.409">
+    <title lang="en">Premier League Netbusters</title>
+    <desc lang="en">Relive all the best goals and action from matchday 18 of the Premier League, including Spurs v Brighton, Aston Villa v Liverpool, Fulham v Arsenal, and Man United v Sunderland.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/3-4" />
+    <episode-num system="xmltv_ns">25.16.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101101500 +0100" channel="ee_uk.410">
+    <title lang="en">Women's Cycling - Season Review</title>
+    <desc lang="en">We revisit some of the most exciting women's cycling races of the season, including Binche Chimay Binche, the Grand Prix of Wallonia, and the Eneco Tour.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/18607e16-411d-46e4-aaf7-d68958e55e29/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/18607e16-411d-46e4-aaf7-d68958e55e29/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="ee_uk.411">
+    <title lang="en">Bristol Bears v Newcastle RB</title>
+    <desc lang="en">Boxing Day rugby at Ashton Gate as Pat Lam's Bristol Bears host Dan McFarland's struggling Newcastle Red Bulls in the Gallagher PREM.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/fb9a5245-128b-4d4d-b654-b72b2b30174d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/fb9a5245-128b-4d4d-b654-b72b2b30174d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101093000 +0100" stop="20270101100000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL League Two Goals Show</title>
+    <desc lang="en">A round-up of the Sky Bet League Two goals from the latest batch of fixtures during the 2026-27 season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/caae892d-9f72-4cd8-bf32-3aae4ab0bb7b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/caae892d-9f72-4cd8-bf32-3aae4ab0bb7b/3-4" />
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101093000 +0100" stop="20270101100000 +0100" channel="ee_uk.420">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101093000 +0100" stop="20270101100000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101093000 +0100" stop="20270101094500 +0100" channel="ee_uk.409">
+    <title lang="en">Groundbreaking: Villa Park</title>
+    <desc lang="en">Villa Park is one of the most historic football grounds in the world. We revisit some of the biggest matches to take place at this iconic stadium.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b7f6a035-8429-4623-bbe0-f79397cec457/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/b7f6a035-8429-4623-bbe0-f79397cec457/3-4" />
+    <episode-num system="xmltv_ns">25.3.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101094500 +0100" stop="20270101100000 +0100" channel="ee_uk.409">
+    <title lang="en">Inside The Game: Enzo Maresca</title>
+    <desc lang="en">Manchester City manager Enzo Maresca sits down to explore how his personality controls every movement, moment, and mindset within his team.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d167e147-f552-4561-ae7b-c9b4d0dd9aaa/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d167e147-f552-4561-ae7b-c9b4d0dd9aaa/3-4" />
+    <episode-num system="xmltv_ns">24.4.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101101500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Wrexham v Blackburn</title>
+    <desc lang="en">Wrexham play host to Blackburn Rovers at the SToK Racecourse in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/495fde49-3c02-4c8f-aa62-02be98b6a4b8/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/495fde49-3c02-4c8f-aa62-02be98b6a4b8/3-4" />
+    <episode-num system="xmltv_ns">.315.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="ee_uk.420">
+    <title lang="en">Premier League Review</title>
+    <desc lang="en">A look back at the weekend's action in the Premier League, featuring all of the goals, news and major talking points from around the top flight.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2553b329-42f5-4c2f-88eb-e45d31f3163d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2553b329-42f5-4c2f-88eb-e45d31f3163d/3-4" />
+    <episode-num system="xmltv_ns">2025.16.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Premier League Review</title>
+    <desc lang="en">A look back at the weekend's action in the Premier League, featuring all of the goals, news and major talking points from around the top flight.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2553b329-42f5-4c2f-88eb-e45d31f3163d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2553b329-42f5-4c2f-88eb-e45d31f3163d/3-4" />
+    <episode-num system="xmltv_ns">2025.16.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101133000 +0100" channel="ee_uk.419">
+    <title lang="en">Live United Cup Tennis: POL V SUI</title>
+    <desc lang="en">Poland's defence of the United Cup title opens with a repeat of last year's final against Switzerland as Maja Chwalinska faces Belinda Bencic before Hubert Hurkacz meets Jerome Kym.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Tennis</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9dde810d-7c73-4e24-a07c-687820dd4a5e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9dde810d-7c73-4e24-a07c-687820dd4a5e/3-4" />
+    <episode-num system="xmltv_ns">.2.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101103000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Diegem</title>
+    <desc lang="en">Diegem hosts the Superprestige's final race of 2026 as the women's elite field takes on the floodlit course through the village in the series' seventh round.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8b146eac-138e-4fa6-bc44-ba40d6bd75cf/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8b146eac-138e-4fa6-bc44-ba40d6bd75cf/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="ee_uk.411">
+    <title lang="en">Sale Sharks v Gloucester Rugby</title>
+    <desc lang="en">Sale Sharks welcome Gloucester Rugby to the CorpAcq Stadium for a Boxing Day clash in the Gallagher PREM.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c0cbc47c-c2eb-4973-8d1e-eeabe48b723f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/c0cbc47c-c2eb-4973-8d1e-eeabe48b723f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101101500 +0100" stop="20270101103000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Southampton v West Ham</title>
+    <desc lang="en">Southampton play host to West Ham at St Mary's in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8a95078f-beed-429d-8c4c-1421adc6c6bc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8a95078f-beed-429d-8c4c-1421adc6c6bc/3-4" />
+    <episode-num system="xmltv_ns">.316.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101101500 +0100" stop="20270101114500 +0100" channel="ee_uk.410">
+    <title lang="en">Men's Cycling - Season Review</title>
+    <desc lang="en">Highlights from some of the most exciting men's cycling races of the season, including the Tour of Portugal and the Tour of Abruzzo.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/271e5afc-e4b2-4665-80ca-755d3bfc3296/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/271e5afc-e4b2-4665-80ca-755d3bfc3296/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101103000 +0100" stop="20270101104500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Bristol City v Stoke</title>
+    <desc lang="en">Bristol City play host to Stoke City at Ashton Gate in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/f4442836-f550-4157-bd48-0f9a1a2b1f93/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/f4442836-f550-4157-bd48-0f9a1a2b1f93/3-4" />
+    <episode-num system="xmltv_ns">.317.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101103000 +0100" stop="20270101110000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Diegem</title>
+    <desc lang="en">Action from the 50th edition of the Diegem Cross, as the men's elite field brings the curtain down on the famous night race through the village under the lights.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e3d8ba48-9f7b-4f74-ae5c-ff2f066652f6/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/e3d8ba48-9f7b-4f74-ae5c-ff2f066652f6/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101104500 +0100" stop="20270101110000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Burnley v Lincoln City</title>
+    <desc lang="en">Burnley play host to Lincoln City at Turf Moor in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dd3ce30b-b133-4293-bc02-48f456d034d0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dd3ce30b-b133-4293-bc02-48f456d034d0/3-4" />
+    <episode-num system="xmltv_ns">.318.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101111500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Derby v Sheffield Utd</title>
+    <desc lang="en">Derby County play host to Sheffield United at Pride Park in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c6af9dd9-61e8-43d4-aa64-fcfdd07194e0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/c6af9dd9-61e8-43d4-aa64-fcfdd07194e0/3-4" />
+    <episode-num system="xmltv_ns">.319.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="ee_uk.420">
+    <title lang="en">Sky Sports News</title>
+    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/3-4" />
+    <episode-num system="xmltv_ns">.153.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Sky Sports News</title>
+    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/3-4" />
+    <episode-num system="xmltv_ns">.153.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101113000 +0100" channel="ee_uk.408">
+    <title lang="en">Premier League Netbusters</title>
+    <desc lang="en">Relive all the best goals and action from matchday 18 of the Premier League, including Spurs v Brighton, Aston Villa v Liverpool, Fulham v Arsenal, and Man United v Sunderland.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/3-4" />
+    <episode-num system="xmltv_ns">25.16.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="ee_uk.409">
+    <title lang="en">Mountain Bike World Series Review</title>
+    <desc lang="en">A look back at the highlights of the 2026 WHOOP UCI Mountain Bike World Series Downhill season, which featured nine gruelling rounds.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/db77a4b3-5ca8-4d4d-a211-bcf37fa40e58/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/db77a4b3-5ca8-4d4d-a211-bcf37fa40e58/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="ee_uk.411">
+    <title lang="en">Exeter Chiefs v Saracens</title>
+    <desc lang="en">Exeter Chiefs welcome old rivals Saracens to Sandy Park for a festive Gallagher PREM showdown.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0b4064e2-ea0f-4501-9e7a-768386e7e8df/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0b4064e2-ea0f-4501-9e7a-768386e7e8df/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101111500 +0100" stop="20270101113000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Middlesbrough v Bolton</title>
+    <desc lang="en">Middlesbrough play host to Bolton Wanderers at the Riverside Stadium in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b2c64cbf-8ba9-4361-be6d-9636ea57f2d1/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/b2c64cbf-8ba9-4361-be6d-9636ea57f2d1/3-4" />
+    <episode-num system="xmltv_ns">.320.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101113000 +0100" stop="20270101114500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Norwich City v Charlton</title>
+    <desc lang="en">Norwich City play host to Charlton Athletic at Carrow Road in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0f0e532e-0cac-436c-95e6-f82bb1f3c68b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0f0e532e-0cac-436c-95e6-f82bb1f3c68b/3-4" />
+    <episode-num system="xmltv_ns">.322.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101113000 +0100" stop="20270101120000 +0100" channel="ee_uk.408">
+    <title lang="en">PL Stories: Cesc Fabregas</title>
+    <desc lang="en">From his emergence as a teenage sensation at Arsenal to winning two Premier League titles with Chelsea, Cesc Fabregas reflects on his Hall of Fame career.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101114500 +0100" stop="20270101120000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Swansea City v QPR</title>
+    <desc lang="en">Swansea City play host to Queens Park Rangers at the Swansea.com Stadium in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dbc5c775-aeab-4ec7-a542-f0695d579b37/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dbc5c775-aeab-4ec7-a542-f0695d579b37/3-4" />
+    <episode-num system="xmltv_ns">.323.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101114500 +0100" stop="20270101124500 +0100" channel="ee_uk.410">
+    <title lang="en">Live: Cross Country Skiing WC</title>
+    <desc lang="en">New Year's Day action from the Stade des Tuffes as the Tour de Ski opens in Les Rousses with qualifying for the men's and women's 1.3km classic sprint.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9d6a761a-be8f-4df9-b418-f82fdf2d4b97/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9d6a761a-be8f-4df9-b418-f82fdf2d4b97/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101121500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: West Brom v Preston NE</title>
+    <desc lang="en">West Brom play host to Preston North End at the Hawthorns in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4bdeddf4-4825-4d9e-97fb-3c796ff4da0a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4bdeddf4-4825-4d9e-97fb-3c796ff4da0a/3-4" />
+    <episode-num system="xmltv_ns">.325.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="ee_uk.420">
+    <title lang="en">Sky Sports News</title>
+    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/3-4" />
+    <episode-num system="xmltv_ns">.153.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Sky Sports News</title>
+    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/5ac33efe-7d12-402a-b224-f4d6e2e21f1e/3-4" />
+    <episode-num system="xmltv_ns">.153.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101123000 +0100" channel="ee_uk.408">
+    <title lang="en">The Big Interview: Ashley Cole</title>
+    <desc lang="en">Legendary defender Ashley Cole reflects on a glittering career that saw him lift two Premier League titles at Arsenal and another at Chelsea.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8bb266b1-2fbf-4b14-8cc3-7e0c68c1975b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8bb266b1-2fbf-4b14-8cc3-7e0c68c1975b/3-4" />
+    <episode-num system="xmltv_ns">25.20.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="ee_uk.409">
+    <title lang="en">Mountain Bike World Series Review</title>
+    <desc lang="en">Highlights from the 2026 WHOOP UCI Mountain Bike World Series Cross-Country Olympic season, which culminated in dramatic fashion at Lake Placid, USA.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0a128363-a936-4765-9291-c64eaf84ef8a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0a128363-a936-4765-9291-c64eaf84ef8a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="ee_uk.411">
+    <title lang="en">Bath Rugby v Leicester Tigers</title>
+    <desc lang="en">Bath Rugby welcome Leicester Tigers to The Rec for a festive Gallagher PREM showdown between two of English rugby's biggest names.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/08a5e8a1-5412-4dd1-b80d-f3e9c70de21f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/08a5e8a1-5412-4dd1-b80d-f3e9c70de21f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101121500 +0100" stop="20270101123000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Birmingham v Cardiff</title>
+    <desc lang="en">Birmingham City play host to Cardiff City at St Andrew's in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4177cf79-fe99-4303-953f-54f0f2ef7035/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4177cf79-fe99-4303-953f-54f0f2ef7035/3-4" />
+    <episode-num system="xmltv_ns">.326.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101123000 +0100" stop="20270101124500 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Millwall v Portsmouth</title>
+    <desc lang="en">Millwall play host to Portsmouth at the Den in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/91d606cc-7ed7-4f0d-b7f0-1885ac3e3788/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/91d606cc-7ed7-4f0d-b7f0-1885ac3e3788/3-4" />
+    <episode-num system="xmltv_ns">.321.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101123000 +0100" stop="20270101133000 +0100" channel="ee_uk.408">
+    <title lang="en">Premier League Review</title>
+    <desc lang="en">A look back at matchday 18 of the Premier League, including Man United v Sunderland, Aston Villa v Liverpool, Fulham v Arsenal, and Everton v Man City.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/361c2561-cd97-49b7-a979-1819e06ffc2a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/361c2561-cd97-49b7-a979-1819e06ffc2a/3-4" />
+    <episode-num system="xmltv_ns">25.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101124500 +0100" stop="20270101130000 +0100" channel="virgin_uk.2265">
+    <title lang="en">EFL 26/27: Watford v Wolves</title>
+    <desc lang="en">Watford play host to Wolves at Vicarage Road in the Sky Bet Championship. (29.12)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/6422f366-ad4f-449a-b436-6a8e6e229411/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/6422f366-ad4f-449a-b436-6a8e6e229411/3-4" />
+    <episode-num system="xmltv_ns">.324.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101124500 +0100" stop="20270101130000 +0100" channel="ee_uk.410">
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/3-4" />
+    <episode-num system="xmltv_ns">25.51.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101154500 +0100" channel="virgin_uk.2265">
+    <title lang="en">Live EFL: Millwall v Wolves</title>
+    <desc lang="en">Millwall play host to Wolves at the Den in the Sky Bet Championship.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d6f12f04-cc3a-4b00-88ea-9778f8d9be0d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d6f12f04-cc3a-4b00-88ea-9778f8d9be0d/3-4" />
+    <episode-num system="xmltv_ns">.55.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="ee_uk.420">
+    <title lang="en">WHOOP Soccer Special Pre-Match</title>
+    <desc lang="en">Build up to the afternoon's football with in-depth interviews and features from the biggest names.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/3-4" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="virgin_uk.2258">
+    <title lang="en">WHOOP Soccer Special Pre-Match</title>
+    <desc lang="en">Build up to the afternoon's football with in-depth interviews and features from the biggest names.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/3-4" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101150000 +0100" channel="ee_uk.409">
+    <title lang="en">Australia v NZ - 3rd Test Review</title>
+    <desc lang="en">A look back at the Boxing Day Test between Australia and New Zealand at the MCG, the third match of the first four-Test Trans-Tasman Trophy series.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="ee_uk.410">
+    <title lang="en">Milano Cortina 2026: Hall of Fame</title>
+    <desc lang="en">We look back at some of the outstanding athletes and achievements at the 2026 Winter Olympic Games in Italy.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7f808ebd-280a-487c-a0dd-9ccaf9e23f60/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/7f808ebd-280a-487c-a0dd-9ccaf9e23f60/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="ee_uk.411">
+    <title lang="en">Harlequins v Northampton Saints</title>
+    <desc lang="en">Harlequins face reigning champions Northampton Saints at Allianz Stadium as the Gallagher PREM takes centre stage at Big Game 18.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1226cb61-bca4-43e7-8692-3ee8ca8b6c83/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1226cb61-bca4-43e7-8692-3ee8ca8b6c83/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101133000 +0100" stop="20270101173000 +0100" channel="ee_uk.419">
+    <title lang="en">Live World Darts Championship</title>
+    <desc lang="en">On day 18 of the World Darts Championship, the quarter-finals get underway at Alexandra Palace in London.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Darts</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0d7cd6e0-86af-4a41-9540-a891b8daae97/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0d7cd6e0-86af-4a41-9540-a891b8daae97/3-4" />
+    <episode-num system="xmltv_ns">.32.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101133000 +0100" stop="20270101134500 +0100" channel="ee_uk.408">
+    <title lang="en">What I Wore: Best Of</title>
+    <desc lang="en">We revisit our best conversations with some of the biggest names in football, focusing on classic football shirts and kit culture in the UK.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7b87eb6b-fb63-4337-8123-6f77358af790/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/7b87eb6b-fb63-4337-8123-6f77358af790/3-4" />
+    <episode-num system="xmltv_ns">0.39.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101134500 +0100" stop="20270101150000 +0100" channel="ee_uk.408">
+    <title lang="en">Live Cyclo-cross: Baal</title>
+    <desc lang="en">The X2O Badkamers Trophy reaches Baal for its traditional New Year's Day race, the GP Sven Nys, as the women's elite field takes on the Balenberg.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a6746b2b-9e59-4811-a895-50d3488b4881/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a6746b2b-9e59-4811-a895-50d3488b4881/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="ee_uk.420">
+    <title lang="en">WHOOP Soccer Special Pre-Match</title>
+    <desc lang="en">Build up to the afternoon's football with in-depth interviews and features from the biggest names.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/3-4" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="virgin_uk.2258">
+    <title lang="en">WHOOP Soccer Special Pre-Match</title>
+    <desc lang="en">Build up to the afternoon's football with in-depth interviews and features from the biggest names.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/bb088ec4-1d9c-4f86-a06f-7907df826f39/3-4" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101160000 +0100" channel="ee_uk.410">
+    <title lang="en">Live: Cross Country Skiing WC</title>
+    <desc lang="en">New Year's Day action from the Jura Mountains as the 21st Tour de Ski gets under way with the men's and women's classic sprint finals at Les Rousses.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9a5a6cf1-1a79-46d0-a753-89ee9ea7f436/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9a5a6cf1-1a79-46d0-a753-89ee9ea7f436/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101143000 +0100" channel="ee_uk.411">
+    <title lang="en">The Rugby Breakdown</title>
+    <desc lang="en">Access all areas at a Harlequins training day, as Danny Care and Chris Ashton speak to the biggest names at the club.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/ede7ff83-4ab7-4fdf-b519-30027185a5fe/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/ede7ff83-4ab7-4fdf-b519-30027185a5fe/3-4" />
+    <episode-num system="xmltv_ns">26.0.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101143000 +0100" stop="20270101150000 +0100" channel="ee_uk.411">
+    <title lang="en">Premier League Netbusters</title>
+    <desc lang="en">Relive all the best goals and action from matchday 18 of the Premier League, including Spurs v Brighton, Aston Villa v Liverpool, Fulham v Arsenal, and Man United v Sunderland.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/72fc4c15-5db8-4618-b7cb-601333b70cac/3-4" />
+    <episode-num system="xmltv_ns">25.16.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101183000 +0100" channel="ee_uk.420">
+    <title lang="en">WHOOP Soccer Special</title>
+    <desc lang="en">Stay up to speed with the New Year's Day football up and down the country as goals go in and updates arrive in the studio from around the grounds.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/3-4" />
+    <episode-num system="xmltv_ns">2026.1.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101183000 +0100" channel="virgin_uk.2258">
+    <title lang="en">WHOOP Soccer Special</title>
+    <desc lang="en">Stay up to speed with the New Year's Day football up and down the country as goals go in and updates arrive in the studio from around the grounds.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/3-4" />
+    <episode-num system="xmltv_ns">2026.1.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101161500 +0100" channel="ee_uk.408">
+    <title lang="en">Live Cyclo-cross: Baal</title>
+    <desc lang="en">New Year's Day cyclocross from Baal, where the men's elite field tackles the Balenberg at the GP Sven Nys, round six of the X2O Badkamers Trophy.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/42fcd532-759c-40ce-8ca2-4e27adb01c01/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/42fcd532-759c-40ce-8ca2-4e27adb01c01/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101153000 +0100" channel="ee_uk.409">
+    <title lang="en">Ski Jumping World Cup</title>
+    <desc lang="en">The inaugural women's Four Hills Tournament continues in Garmisch-Partenkirchen with the HS142 competition at the iconic Olympic ski jumping hill.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/56004b30-1da4-40ef-98a2-1ae83951233c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/56004b30-1da4-40ef-98a2-1ae83951233c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="ee_uk.411">
+    <title lang="en">Fishing: On the Bank</title>
+    <desc lang="en">Hughesey dives beneath the surface to see what really happens when you cast. Then Fordy heads to a rather special trout stillwater, 1000 feet above sea level on Exmoor.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fishing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/3-4" />
+    <episode-num system="xmltv_ns">25.18.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101153000 +0100" stop="20270101160000 +0100" channel="ee_uk.409">
+    <title lang="en">Ski Jumping World Cup</title>
+    <desc lang="en">The men's Four Hills Tournament heads to Garmisch-Partenkirchen as the world's leading ski jumpers bid to qualify for a place in the HS142 competition.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4611d280-8095-438d-9ff9-6f9233fab71e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4611d280-8095-438d-9ff9-6f9233fab71e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101154500 +0100" stop="20270101181500 +0100" channel="virgin_uk.2265">
+    <title lang="en">Live EFL: Acc Stanley v Shrewsbury</title>
+    <desc lang="en">Accrington Stanley play host to Shrewsbury Town in Sky Bet League Two.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e4649ece-eadd-4691-8aab-353571583243/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/e4649ece-eadd-4691-8aab-353571583243/3-4" />
+    <episode-num system="xmltv_ns">.9.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101184500 +0100" channel="ee_uk.409">
+    <title lang="en">Live: Ski Jumping World Cup</title>
+    <desc lang="en">Ski jumping's traditional New Year's Day showpiece from Garmisch-Partenkirchen, where Domen Prevc defends his title at the Four Hills Tournament's second stop.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d42da6c1-8f64-4a46-a614-ff12ec9526f1/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d42da6c1-8f64-4a46-a614-ff12ec9526f1/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101163000 +0100" channel="ee_uk.410">
+    <title lang="en">Inside Serie A</title>
+    <desc lang="en">A round up of all the latest news from Serie A ahead of matchday 17.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/3-4" />
+    <episode-num system="xmltv_ns">2025.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101170000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from the opening event of the 2026 Rolex SailGP Championship, as 12 elite teams battled it out in the Oracle Perth Sail Grand Prix.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dce2e447-2386-4328-85d0-011ccfbd9887/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dce2e447-2386-4328-85d0-011ccfbd9887/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101161500 +0100" stop="20270101184500 +0100" channel="ee_uk.408">
+    <title lang="en">Live: Ski Jumping World Cup</title>
+    <desc lang="en">Ski jumping's traditional New Year's Day showpiece from Garmisch-Partenkirchen, where Domen Prevc defends his title at the Four Hills Tournament's second stop.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d42da6c1-8f64-4a46-a614-ff12ec9526f1/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d42da6c1-8f64-4a46-a614-ff12ec9526f1/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101163000 +0100" stop="20270101173000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Barcelona 1992</title>
+    <desc lang="en">We revisit the enthralling 1992 European Grand Prix in Barcelona. The very first 500cc race at the new Montmelo circuit saw representatives from three manufacturers on the podium.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1c1834f5-d575-450a-a567-49a9eb9ace9c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1c1834f5-d575-450a-a567-49a9eb9ace9c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101180000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Rolex SailGP Championship highlights from the ITM New Zealand Sail Grand Prix in Auckland, as teams battled for victory in front of a passionate crowd at Waitemata Harbour.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/772d2245-711f-4135-a44a-76b27bf4e4f8/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/772d2245-711f-4135-a44a-76b27bf4e4f8/3-4" />
+    <episode-num system="xmltv_ns">2025.11.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101173000 +0100" stop="20270101181500 +0100" channel="ee_uk.419">
+    <title lang="en">WHOOP Soccer Special</title>
+    <desc lang="en">Stay up to speed with the New Year's Day football up and down the country as goals go in and updates arrive in the studio from around the grounds.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1b4d29ed-28d0-4674-876b-72c866165cbc/3-4" />
+    <episode-num system="xmltv_ns">2026.1.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101173000 +0100" stop="20270101183000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Donington 1992</title>
+    <desc lang="en">We revisit the thrilling 1992 British Grand Prix at Donington. Having announced that he would retire at the end of the season, Wayne Gardner scored an emotional final GP victory.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1a04b36f-8864-45cb-ac0b-a5c47903f663/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1a04b36f-8864-45cb-ac0b-a5c47903f663/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101190000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from the second Rolex SailGP Championship round of the season, as 13 elite teams battled for glory at the iconic Sydney Harbour.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/35b18c9f-40ed-4443-aa9d-76f666a09653/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/35b18c9f-40ed-4443-aa9d-76f666a09653/3-4" />
+    <episode-num system="xmltv_ns">2025.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101181500 +0100" stop="20270101210000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Live EFL: Burnley v Sheff Utd</title>
+    <desc lang="en">Burnley play host to Sheffield United at Turf Moor in the Sky Bet Championship.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/93161e9b-818a-4d5d-8243-fe01be84270b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/93161e9b-818a-4d5d-8243-fe01be84270b/3-4" />
+    <episode-num system="xmltv_ns">.57.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101181500 +0100" stop="20270101203000 +0100" channel="ee_uk.419">
+    <title lang="en">Live EFL: Burnley v Sheff Utd</title>
+    <desc lang="en">Burnley play host to Sheffield United at Turf Moor in the Sky Bet Championship.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/93161e9b-818a-4d5d-8243-fe01be84270b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/93161e9b-818a-4d5d-8243-fe01be84270b/3-4" />
+    <episode-num system="xmltv_ns">.57.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101183000 +0100" stop="20270101190000 +0100" channel="ee_uk.420">
+    <title lang="en">Premier League Stories</title>
+    <desc lang="en">Cesc Fàbregas reflects on a career that saw him score 50 goals and 111 assists in 350 Premier League appearances, as he joins the Premier League Hall of Fame.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101183000 +0100" stop="20270101190000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Premier League Stories</title>
+    <desc lang="en">Cesc Fàbregas reflects on a career that saw him score 50 goals and 111 assists in 350 Premier League appearances, as he joins the Premier League Hall of Fame.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101183000 +0100" stop="20270101193000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Assen 1992</title>
+    <desc lang="en">We revisit the epic 1992 Dutch Grand Prix at Assen as Alex Criville, John Kocinski and Alex Barros went wheel-to-wheel in one of the most tense and memorable battles in history.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/44b9050a-3100-4453-8033-36f4b44b7d9f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/44b9050a-3100-4453-8033-36f4b44b7d9f/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101184500 +0100" stop="20270101190000 +0100" channel="ee_uk.408">
+    <title lang="en">Inside The Game: Thomas Frank</title>
+    <desc lang="en">Crystal Palace manager Thomas Frank sits down to explore how his personality controls every movement, moment, and mindset within his team.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/97d5c615-cf1f-43c1-8eff-37eddf6f086b/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/97d5c615-cf1f-43c1-8eff-37eddf6f086b/3-4" />
+    <episode-num system="xmltv_ns">24.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101184500 +0100" stop="20270101190000 +0100" channel="ee_uk.409">
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/3-4" />
+    <episode-num system="xmltv_ns">25.51.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101193000 +0100" channel="ee_uk.420">
+    <title lang="en">Premier League The Big Interview</title>
+    <desc lang="en">Ashley Cole reflects on a career that saw him lift two titles at Arsenal and another at Chelsea, explaining how studying attackers helped him become one of the world's best defenders.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/3-4" />
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101193000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Premier League The Big Interview</title>
+    <desc lang="en">Ashley Cole reflects on a career that saw him lift two titles at Arsenal and another at Chelsea, explaining how studying attackers helped him become one of the world's best defenders.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/3-4" />
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101193000 +0100" channel="ee_uk.408">
+    <title lang="en">The Fantasy Show</title>
+    <desc lang="en">Join the Fantasy Premier League experts for insight and tips ahead of gameweek 19.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/78719308-5011-465f-b35a-cdb906c7b365/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/78719308-5011-465f-b35a-cdb906c7b365/3-4" />
+    <episode-num system="xmltv_ns">25.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101193000 +0100" channel="ee_uk.409">
+    <title lang="en">Inside Serie A</title>
+    <desc lang="en">A round up of all the latest news from Serie A ahead of matchday 17.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/3-4" />
+    <episode-num system="xmltv_ns">2025.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101200000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from SailGP's long-awaited debut at Guanabara Bay in Rio de Janeiro, Brazil.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b8d57fa9-079e-48f9-a824-268bfe6ade1f/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/b8d57fa9-079e-48f9-a824-268bfe6ade1f/3-4" />
+    <episode-num system="xmltv_ns">2025.27.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101200000 +0100" channel="ee_uk.420">
+    <title lang="en">Boss with Jamie Carragher: Arteta</title>
+    <desc lang="en">Jamie Carragher interviews some of the Premier League's top managers.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d9ecb3fc-736d-47ec-acad-e736140f35c5/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d9ecb3fc-736d-47ec-acad-e736140f35c5/3-4" />
+    <episode-num system="xmltv_ns">2025.4.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101200000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Boss with Jamie Carragher: Arteta</title>
+    <desc lang="en">Jamie Carragher interviews some of the Premier League's top managers.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d9ecb3fc-736d-47ec-acad-e736140f35c5/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d9ecb3fc-736d-47ec-acad-e736140f35c5/3-4" />
+    <episode-num system="xmltv_ns">2025.4.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101200000 +0100" channel="ee_uk.408">
+    <title lang="en">Premier League Preview</title>
+    <desc lang="en">A look ahead to matchday 19 of the Premier League, including Brighton v Man United, Man City v Spurs, Chelsea v Newcastle, and Arsenal v Ipswich.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/474df28d-2c54-41fc-926e-4f1c66d06895/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/474df28d-2c54-41fc-926e-4f1c66d06895/3-4" />
+    <episode-num system="xmltv_ns">25.18.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101194500 +0100" channel="ee_uk.409">
+    <title lang="en">TNT Sports Cricket Reload</title>
+    <desc lang="en">A look back at the best of the batting from the second Test between Australia and New Zealand at Adelaide Oval in the series for the Trans-Tasman Trophy.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2408b6ad-4c00-4dc5-ad1f-ab808474d4bf/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/2408b6ad-4c00-4dc5-ad1f-ab808474d4bf/3-4" />
+    <episode-num system="xmltv_ns">24.243.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101203000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Assen 1993</title>
+    <desc lang="en">We revisit the controversial 1993 Dutch Grand Prix at Assen, featuring an enthralling three-way battle for first place between Kevin Schwantz, Alex Barros and Mick Doohan.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dcf5350c-2a41-4a0d-a472-42c9bb4cd841/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/dcf5350c-2a41-4a0d-a472-42c9bb4cd841/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101194500 +0100" stop="20270101200000 +0100" channel="ee_uk.409">
+    <title lang="en">TNT Sports Cricket Reload</title>
+    <desc lang="en">Relive the standout bowling spells from the second Test in Adelaide, as Australia and New Zealand met again in the first-ever four-Test Trans-Tasman series.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a152bfa0-0db3-44db-9142-b6997a0f3aca/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a152bfa0-0db3-44db-9142-b6997a0f3aca/3-4" />
+    <episode-num system="xmltv_ns">24.244.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101203000 +0100" channel="ee_uk.420">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101203000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101230000 +0100" channel="ee_uk.408">
+    <title lang="en">Live: Gloucester v Bristol</title>
+    <desc lang="en">George Skivington's Gloucester welcome Pat Lam's Bristol Bears to Kingsholm for a New Year's Day West Country derby in the Gallagher PREM.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/50cc4c1c-1bb5-46e0-bd3d-dd8a4eb4adf2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/50cc4c1c-1bb5-46e0-bd3d-dd8a4eb4adf2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101220000 +0100" channel="ee_uk.409">
+    <title lang="en">Australia v NZ - 3rd Test Review</title>
+    <desc lang="en">A look back at the Boxing Day Test between Australia and New Zealand at the MCG, the third match of the first four-Test Trans-Tasman Trophy series.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101210000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from round five of the 2026 Rolex SailGP Championship as 13 elite teams battled it out for glory on the iconic turquoise waters of Bermuda.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/17d8f39d-77c6-45f2-84eb-032e7f2e41da/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/17d8f39d-77c6-45f2-84eb-032e7f2e41da/3-4" />
+    <episode-num system="xmltv_ns">2025.35.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101203000 +0100" stop="20270101233000 +0100" channel="ee_uk.420">
+    <title lang="en">Live FNF: Leeds United v Everton</title>
+    <desc lang="en">On Friday Night Football, Leeds United play host to Everton at Elland Road in the Premier League.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/3-4" />
+    <episode-num system="xmltv_ns">.7.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101203000 +0100" stop="20270101233000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Live FNF: Leeds United v Everton</title>
+    <desc lang="en">On Friday Night Football, Leeds United play host to Everton at Elland Road in the Premier League.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/3-4" />
+    <episode-num system="xmltv_ns">.7.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101203000 +0100" stop="20270101230000 +0100" channel="ee_uk.419">
+    <title lang="en">Live FNF: Leeds United v Everton</title>
+    <desc lang="en">On Friday Night Football, Leeds United play host to Everton at Elland Road in the Premier League.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d64a4ddc-911e-487a-a0be-086c872dd5cc/3-4" />
+    <episode-num system="xmltv_ns">.7.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101203000 +0100" stop="20270101213000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Suzuka 1993</title>
+    <desc lang="en">We revisit the thrilling 1993 Japanese Grand Prix at the Suzuka Circuit as Americans and bitter rivals Kevin Schwantz and Wayne Rainey went wheel-to-wheel in a tense and epic duel.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/33e3baa7-a7ad-464d-b4cb-6e3a6567363e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/33e3baa7-a7ad-464d-b4cb-6e3a6567363e/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101210000 +0100" stop="20270101220000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Sky Sports Catch-Up</title>
+    <desc lang="en">Take a moment to catch-up with the all biggest sports stories hitting the headlines.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/3-4" />
+    <episode-num system="xmltv_ns">.58.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101210000 +0100" stop="20270101220000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from the 2026 Mubadala New York Sail Grand Prix, featuring high-stakes racing set against New York's iconic skyline, with world-class teams pushing the limits all weekend.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0aea364f-7700-40f5-bfb6-0eb90e437e7e/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0aea364f-7700-40f5-bfb6-0eb90e437e7e/3-4" />
+    <episode-num system="xmltv_ns">2025.42.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101213000 +0100" stop="20270101223000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Classics: Donington 1993</title>
+    <desc lang="en">We revisit the incident-packed 1993 British Grand Prix at Donington as the battle for the title raged on between Americans and arch-rivals Kevin Schwantz and Wayne Rainey.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3f816d13-f89d-4e89-b02a-a056728809d2/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3f816d13-f89d-4e89-b02a-a056728809d2/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270101230000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Sky Sports Catch-Up</title>
+    <desc lang="en">Take a moment to catch-up with the all biggest sports stories hitting the headlines.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/3-4" />
+    <episode-num system="xmltv_ns">.58.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270101223000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Baal</title>
+    <desc lang="en">The X2O Badkamers Trophy reaches Baal for its traditional New Year's Day race, the GP Sven Nys, as the women's elite field takes on the Balenberg.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a3c37657-def8-472b-9216-498d74339d6a/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a3c37657-def8-472b-9216-498d74339d6a/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270101230000 +0100" channel="ee_uk.411">
+    <title lang="en">SailGP Highlights 2026</title>
+    <desc lang="en">Highlights from the Rolex SailGP Championship in Halifax, Canada. This dramatic race delivered one of the most fiercely contested events of the season so far.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Sailing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8ce2acfe-62eb-42ab-b0fd-3d2457022c72/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8ce2acfe-62eb-42ab-b0fd-3d2457022c72/3-4" />
+    <episode-num system="xmltv_ns">2025.50.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101223000 +0100" stop="20270101230000 +0100" channel="ee_uk.409">
+    <title lang="en">Cyclo-cross: Baal</title>
+    <desc lang="en">New Year's Day cyclocross from Baal, where the men's elite field tackles the Balenberg at the GP Sven Nys, round six of the X2O Badkamers Trophy.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/6e90a02b-875d-4833-b772-cd993325466c/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/6e90a02b-875d-4833-b772-cd993325466c/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101223000 +0100" stop="20270101230000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP: Thailand Sprint</title>
+    <desc lang="en">Action from the first Sprint race of the 2026 MotoGP season at Chang International Circuit in Thailand. Who will register the first win of the year?</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/568c2ac9-a2eb-4788-b976-5495bbefb458/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/568c2ac9-a2eb-4788-b976-5495bbefb458/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102000000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Sky Sports Catch-Up</title>
+    <desc lang="en">Take a moment to catch-up with the all biggest sports stories hitting the headlines.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/3-4" />
+    <episode-num system="xmltv_ns">.58.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102000000 +0100" channel="ee_uk.419">
+    <title lang="en">Live World Darts Championship</title>
+    <desc lang="en">On day 18 of the World Darts Championship, the quarter-finals continue at Alexandra Palace in London.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Darts</category>
+    <icon src="https://images.metadata.sky.com/pd-image/65c89e94-be4a-4ae7-a299-d939179a0df7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/65c89e94-be4a-4ae7-a299-d939179a0df7/3-4" />
+    <episode-num system="xmltv_ns">.33.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102003000 +0100" channel="ee_uk.408">
+    <title lang="en">Lewis Moody vs MND</title>
+    <desc lang="en">Former England rugby union captain and World Cup winner Lewis Moody opens up about his battle with the muscle-wasting condition motor neurone disease.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d6f7cbb8-95ca-42c8-be5c-8e286be6f74d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d6f7cbb8-95ca-42c8-be5c-8e286be6f74d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102013000 +0100" channel="ee_uk.409">
+    <title lang="en">UFC Reloaded</title>
+    <desc lang="en">A look back at UFC 211 from May 2017 in Dallas, Texas, featuring the thrilling headline bout between Stipe Miocic and Junior Dos Santos.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/02dae6f0-2195-37ba-82df-a430c2f91694/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/02dae6f0-2195-37ba-82df-a430c2f91694/3-4" />
+    <episode-num system="xmltv_ns">5.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270101231500 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Rewind: Thailand 2026</title>
+    <desc lang="en">A look back at the best of the action from the opening round of the MotoGP season at Chang International Circuit in Buriram, Thailand. Who would top the first podium of the year?</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/4064f5aa-8961-4bfb-b323-466a334e61d7/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/4064f5aa-8961-4bfb-b323-466a334e61d7/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270101233000 +0100" channel="ee_uk.411">
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/3-4" />
+    <episode-num system="xmltv_ns">25.51.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101231500 +0100" stop="20270101234500 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP: Brazil Sprint Race</title>
+    <desc lang="en">Sprint race action to close out Saturday from the 2026 Grand Prix of Brazil at Autodromo Internacional Ayrton Senna.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/76d140b1-4ebe-4263-abcd-08aafe89138d/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/76d140b1-4ebe-4263-abcd-08aafe89138d/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102000000 +0100" channel="ee_uk.420">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102000000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Transfer 360: Paul Merson</title>
+    <desc lang="en">Follow the brilliant career of Paul Merson, including why he left Arsenal and the story of how he joined Aston Villa. Contains themes of suicide.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/3a686b4f-d964-447b-9b6f-3e3a20bc8595/3-4" />
+    <episode-num system="xmltv_ns">2025.5.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="BBFC">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102003000 +0100" channel="ee_uk.411">
+    <title lang="en">Fishing: On the Bank</title>
+    <desc lang="en">Hughesey dives beneath the surface to see what really happens when you cast. Then Fordy heads to a rather special trout stillwater, 1000 feet above sea level on Exmoor.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fishing</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8163203d-55a2-48d4-9b13-7d6b76fd18e0/3-4" />
+    <episode-num system="xmltv_ns">25.18.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270101234500 +0100" stop="20270102000000 +0100" channel="ee_uk.410">
+    <title lang="en">MotoGP Rewind: Brazil 2026</title>
+    <desc lang="en">A look back at round two of the 2026 MotoGP season at Autodromo Internacional de Goiania in Brazil, as Marco Bezzecchi continued his impressive start to the season.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0c15c1b0-dc76-4a0a-89de-ecbf5d14ee36/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0c15c1b0-dc76-4a0a-89de-ecbf5d14ee36/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102010000 +0100" channel="virgin_uk.2265">
+    <title lang="en">Sky Sports Catch-Up</title>
+    <desc lang="en">Take a moment to catch-up with the all biggest sports stories hitting the headlines.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/64faa470-4d31-477e-a99b-d23b363a8980/3-4" />
+    <episode-num system="xmltv_ns">.58.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102003000 +0100" channel="ee_uk.420">
+    <title lang="en">Premier League The Big Interview</title>
+    <desc lang="en">Ashley Cole reflects on a career that saw him lift two titles at Arsenal and another at Chelsea, explaining how studying attackers helped him become one of the world's best defenders.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/3-4" />
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102003000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Premier League The Big Interview</title>
+    <desc lang="en">Ashley Cole reflects on a career that saw him lift two titles at Arsenal and another at Chelsea, explaining how studying attackers helped him become one of the world's best defenders.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/0858a6b9-16be-4163-a2d7-7ac5cc4ea0d3/3-4" />
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102060000 +0100" channel="ee_uk.419">
+    <title lang="en">Live United Cup Tennis: FRA v GBR</title>
+    <desc lang="en">Great Britain's United Cup campaign starts out in Sydney, where Emma Raducanu goes up against France's Diane Parry before Wimbledon star Arthur Fery encounters Arthur Fils.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Tennis</category>
+    <icon src="https://images.metadata.sky.com/pd-image/1a67aca1-0634-41e4-849e-9b5c07583bdc/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/1a67aca1-0634-41e4-849e-9b5c07583bdc/3-4" />
+    <episode-num system="xmltv_ns">.3.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102003000 +0100" channel="ee_uk.410">
+    <title lang="en">Ski Jumping World Cup</title>
+    <desc lang="en">Ski jumping's traditional New Year's Day showpiece from Garmisch-Partenkirchen, where Domen Prevc defends his title at the Four Hills Tournament's second stop.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://images.metadata.sky.com/pd-image/61a8040c-82aa-457d-a938-39fe0708c231/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/61a8040c-82aa-457d-a938-39fe0708c231/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102010000 +0100" channel="ee_uk.420">
+    <title lang="en">Premier League Stories</title>
+    <desc lang="en">Cesc Fàbregas reflects on a career that saw him score 50 goals and 111 assists in 350 Premier League appearances, as he joins the Premier League Hall of Fame.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102010000 +0100" channel="virgin_uk.2258">
+    <title lang="en">Premier League Stories</title>
+    <desc lang="en">Cesc Fàbregas reflects on a career that saw him score 50 goals and 111 assists in 350 Premier League appearances, as he joins the Premier League Hall of Fame.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102010000 +0100" channel="ee_uk.408">
+    <title lang="en">PL Stories: Cesc Fabregas</title>
+    <desc lang="en">From his emergence as a teenage sensation at Arsenal to winning two Premier League titles with Chelsea, Cesc Fabregas reflects on his Hall of Fame career.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/d63d5699-5a42-447b-8f32-3be59ddce155/3-4" />
+    <episode-num system="xmltv_ns">5.30.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102023000 +0100" channel="ee_uk.410">
+    <title lang="en">Australia v India: 1st Test Review</title>
+    <desc lang="en">A review of the first Test between Australia and India at Optus Stadium. Who would make a winning start to this five-match series?</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cricket</category>
+    <icon src="https://images.metadata.sky.com/pd-image/38aac039-3d09-4515-8134-3392afe9d6d9/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/38aac039-3d09-4515-8134-3392afe9d6d9/3-4" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102010000 +0100" channel="ee_uk.411">
+    <title lang="en">Inside Serie A</title>
+    <desc lang="en">A round up of all the latest news from Serie A ahead of matchday 17.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/9fd8aa2f-8aa2-4fd0-b97e-fb9388742d33/3-4" />
+    <episode-num system="xmltv_ns">2025.17.</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <subtitles type="teletext" />
   </programme>
 </tv>
